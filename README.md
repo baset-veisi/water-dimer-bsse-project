@@ -225,12 +225,3 @@ papers/
 large ORCA binary/intermediate files
 ```
 
-
----
-
-## Author
-
-Baset Veisi Tabar
-Molecular Modeling of Materials final project
-Politecnico di Milano
-
