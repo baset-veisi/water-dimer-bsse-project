@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ORCA large/binary/intermediate files
+*.gbw
+*.tmp
+*.ges
+*.hess
+*.engrad
+*.densities
+*.cube
+*.molden.input
+*.nto
+*.uno
+*.qro
+*.loc
+
+# Archives / installers
+*.zip
+*.tar
+*.tar.gz
+*.dmg
+
+# Do not commit local ORCA binaries or license-related files
+orca
+orca_*
+
+# IDE
+.idea/
+
+# Literature PDFs / copyrighted papers
+papers/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
