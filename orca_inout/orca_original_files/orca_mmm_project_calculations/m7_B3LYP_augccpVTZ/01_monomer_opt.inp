@@ -1,0 +1,27 @@
+# M7.1: Water monomer optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: aug-cc-pVTZ
+#
+# Purpose:
+# Obtain the optimized H2O geometry and E_monomer for the M7 interaction-energy calculation.
+#
+# Difference from M4/M5:
+# M4 used B3LYP/G/def2-TZVP.
+# M5 used B3LYP/G/def2-TZVPD.
+# M7 uses B3LYP/G/aug-cc-pVTZ.
+#
+# This changes from the def2 basis family to an augmented Dunning
+# correlation-consistent triple-zeta basis.
+#
+# The goal is to connect the reduced ORCA reproduction to the
+# cc-pVnZ / aug-cc-pVnZ basis-family trends discussed in the paper.
+
+! B3LYP/G aug-cc-pVTZ TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

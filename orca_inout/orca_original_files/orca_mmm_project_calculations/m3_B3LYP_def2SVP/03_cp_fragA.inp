@@ -1,0 +1,28 @@
+# M3.3: Counterpoise fragment A single-point calculation
+# Method: Gaussian-style B3LYP functional
+# Basis: def2-SVP
+#
+# Purpose:
+# Compute E_A^AB, the energy of water monomer A in the full M3 dimer basis.
+#
+# Protocol:
+# - Atoms 1-3 are real: water monomer A.
+# - Atoms 4-6 are ghost atoms: water monomer B contributes basis functions only.
+# - Geometry is fixed at the converged M3.2 dimer geometry.
+# - This is a single-point calculation, not an optimization.
+#
+# Important:
+# Do not use TightOpt here. This is a CP-SP single-point correction.
+
+! B3LYP/G def2-SVP TightSCF DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* xyz 0 1
+O    0.1596630000   0.0546250000  -0.3639570000
+H    0.8366940000  -0.1029800000   0.3099980000
+H   -0.4892020000   0.6119660000   0.0897090000
+O:  -1.2776000000  -2.3824580000   0.1126370000
+H:  -0.7813660000  -1.5982570000  -0.1843760000
+H:  -1.4287450000  -2.8711910000  -0.7065840000
+*

@@ -1,0 +1,27 @@
+# M2.1: Water monomer optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: 6-31+G(d,p)
+#
+# Purpose:
+# Obtain the optimized H2O geometry and E_monomer for the M2 interaction-energy calculation.
+#
+# Difference from M1.1:
+# M1.1 used 6-31G(d,p).
+# M2.1 uses 6-31+G(d,p), adding diffuse functions on the non-hydrogen atom.
+#
+# This allows us to test how adding diffuse basis flexibility changes:
+# - monomer energy
+# - dimer geometry
+# - uncorrected interaction energy
+# - CP-SP corrected interaction energy
+# - size of the BSSE correction
+
+! B3LYP/G 6-31+G(d,p) TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

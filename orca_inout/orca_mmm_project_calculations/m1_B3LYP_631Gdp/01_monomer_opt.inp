@@ -1,0 +1,14 @@
+# M1.1: Water monomer optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: 6-31G(d,p)
+# Purpose: obtain optimized H2O geometry and E_monomer for the M1 interaction-energy calculation.
+# The bond length and angle are found via https://cccbdb.nist.gov/exp2x.asp
+! B3LYP/G 6-31G(d,p) TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

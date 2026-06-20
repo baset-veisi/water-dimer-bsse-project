@@ -1,0 +1,3129 @@
+*************************************************
+******************* ORCA 6.0.1 ******************
+*************************************************
+$Calculation_Status
+   &GeometryIndex 50
+   &ListStatus       OUT
+   &VERSION [&Type "String"] "6.0.1"
+   &PROGNAME [&Type "String"] "LeanSCF"
+   &STATUS [&Type "String"] "NORMAL TERMINATION"
+$End
+$Geometry
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.268611341854    0.135612416549   -0.683901336497
+              H      1.592755671976   -0.190724389518    0.530499038123
+              H     -0.924985037758    1.182598173512    0.218183999970
+              O     -2.378091838163   -4.523970349537    0.211815622899
+              H     -1.489895988780   -3.021186428524   -0.365971922000
+              H     -2.700828715945   -5.465484821788   -1.313885006940
+$End
+$SCF_Energy
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -2.4096858852812886e+02
+$End
+$DFT_Energy
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 21
+   &EEXCHANGE [&Type "Double"]      -2.9610608976304341e+01
+   &ECORR [&Type "Double"]      -1.0181230526992453e+00
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -3.0628732029003586e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -2.4096858852812886e+02  "No Van der Waals correction"
+$End
+$Mulliken_Population_Analysis
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] 
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &ATOMICCHARGES [&Type "ArrayOfDoubles", &Dim (6,1)] 
+                                                         0
+
+0                                     -1.3396844464921962e+00
+1                                      3.8525089042212690e-01
+2                                      7.7280936577810322e-02
+3                                     -6.4983212135288504e-01
+4                                      3.9485484963589434e-01
+5                                      2.7611017571545826e-02
+$End
+$Mayer_Population_Analysis
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6 "Total number of atoms"
+   &BONDTHRESH [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &NBONDORDERSPRINT [&Type "Integer"] 10 "The number of bond orders larger than threshold"
+   &BONDORDERS [&Type "ArrayOfDoubles", &Dim (10,1)] "The bond orders"
+                                                         0
+
+0                                      5.8778230135944987e-01
+1                                      8.2321066302500534e-01
+2                                      5.5623358792493391e+00
+3                                      3.4560349745938912e-01
+4                                      2.2113140688682195e-01
+5                                      3.4200633758320342e-01
+6                                      6.7883832491907536e-01
+7                                      1.5387099295381128e+00
+8                                      7.6794438510888019e-01
+9                                      1.3839911988266784e+00
+   &COMPONENTS [&Type "ArrayOfIntegers", &Dim (10,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                           8                           1                           1
+1                                                        0                           8                           2                           1
+2                                                        0                           8                           3                           8
+3                                                        0                           8                           4                           1
+4                                                        0                           8                           5                           1
+5                                                        1                           1                           2                           1
+6                                                        1                           1                           3                           8
+7                                                        2                           1                           3                           8
+8                                                        3                           8                           4                           1
+9                                                        3                           8                           5                           1
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &NA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      9.3396844464921998e+00
+1                                      6.1474910957787332e-01
+2                                      9.2271906342218957e-01
+3                                      8.6498321213528868e+00
+4                                      6.0514515036410577e-01
+5                                      9.7238898242845440e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (6,1)] "Total nuclear charge"
+                                                         0
+
+0                                      8.0000000000000000e+00
+1                                      1.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      8.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                     -1.3396844464921998e+00
+1                                      3.8525089042212668e-01
+2                                      7.7280936577810433e-02
+3                                     -6.4983212135288682e-01
+4                                      3.9485484963589423e-01
+5                                      2.7611017571545604e-02
+   &VA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's total valence"
+                                                         0
+
+0                                     -5.5903986595680642e+01
+1                                      1.0190964055796352e+00
+2                                      1.3338327427070558e+00
+3                                     -3.7026342187444556e+00
+4                                      6.7422460670169604e-01
+5                                      1.1470841501125595e+00
+   &BVA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      7.5400637479799997e+00
+1                                      1.6340059988489988e+00
+2                                      2.7516424017581516e+00
+3                                      9.9318197176420870e+00
+4                                      1.1333369820705339e+00
+5                                      1.6629572460735345e+00
+   &FA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's free valence"
+                                                         0
+
+0                                     -6.3444050343660642e+01
+1                                     -6.1490959326936345e-01
+2                                     -1.4178096590510960e+00
+3                                     -1.3634453936386542e+01
+4                                     -4.5911237536883792e-01
+5                                     -5.1587309596097508e-01
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.5911688635957363e+01
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -7.4163206011563956e+00
+1                                      5.5570177627059181e+00
+2                                     -9.2073657302298795e-01
+3                                      6.8554028448825797e+00
+4                                     -2.8769313390160169e+00
+5                                      4.0186993969935214e+00
+6                                      8.9371485228627867e-01
+7                                     -1.1817033660416116e+00
+8                                     -3.8435948194570533e+00
+9                                      8.7526339804319653e-01
+10                                    -4.0382687665768842e+00
+11                                     5.2761899985077259e+00
+12                                     1.0659160779477947e+00
+13                                     2.5564704806870062e+00
+14                                    -2.4475328127779857e-02
+15                                    -2.2739765721150107e+00
+16                                    -1.6584772161273582e-02
+17                                    -4.5060826758209895e+00
+$End
+$Geometry
+   &GeometryIndex 2
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.317687315440    0.065782156869   -0.662095772767
+              H      1.499115795143   -0.190923069690    0.472799968424
+              H     -0.929285108482    1.149280497329    0.273413205541
+              O     -2.374518879769   -4.427766450549    0.133618465009
+              H     -1.499190713298   -3.046507961716   -0.400320636549
+              H     -2.646242975850   -5.433020571549   -1.220674834103
+$End
+$SCF_Energy
+   &GeometryIndex 2
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5285622295396075e+02
+$End
+$DFT_Energy
+   &GeometryIndex 2
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4270596327893561e+01
+   &ECORR [&Type "Double"]      -8.8348535704307096e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5154081684936632e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5285622295396075e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 2
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.2945040015349541e-01
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.1165797992972111e-01
+1                                     -4.1340959558236821e-02
+2                                      5.8548504888471742e-02
+3                                     -9.3851112483534338e-02
+4                                      2.1554266976798811e-02
+5                                     -8.0971884909431024e-02
+6                                     -1.9022896586310484e-02
+7                                      1.7234862333871642e-02
+8                                      2.1411476495643775e-02
+9                                      2.5642469859025047e-02
+10                                     1.5825915916622552e-02
+11                                    -8.0081129827175579e-02
+12                                    -3.7007361570363828e-02
+13                                    -5.7936466665481412e-02
+14                                     2.3106004658416029e-02
+15                                     1.2580920814542158e-02
+16                                     4.4662380987954747e-02
+17                                     5.7987028694781811e-02
+$End
+$Geometry
+   &GeometryIndex 3
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.298996819263    0.053349351451   -0.691085004400
+              H      1.524698785259   -0.163466923046    0.501964510385
+              H     -0.926899754565    1.108396042789    0.319511919544
+              O     -2.397557351668   -4.368182025092    0.109591885531
+              H     -1.459620197194   -2.963380917905   -0.461248486555
+              H     -2.672052867911   -5.549870927503   -1.181994428949
+$End
+$SCF_Energy
+   &GeometryIndex 3
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5286722175234951e+02
+$End
+$DFT_Energy
+   &GeometryIndex 3
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4229972877793609e+01
+   &ECORR [&Type "Double"]      -8.8186315328657461e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5111836031080184e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5286722175234951e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 3
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.2655092859721484e-01
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      7.1269499531199640e-02
+1                                     -3.3543254691050683e-02
+2                                      1.3156322200414960e-02
+3                                     -5.6435202778143123e-02
+4                                      1.3511236057209386e-02
+5                                     -4.0562486810700127e-02
+6                                     -1.6264375201722553e-02
+7                                      1.6853236465887989e-02
+8                                      2.6335573012363139e-02
+9                                      1.5682005343516991e-02
+10                                     8.4483692347575093e-03
+11                                    -3.8263099688654434e-02
+12                                    -1.5535181188158609e-02
+13                                    -1.9270273613754940e-02
+14                                     1.6721811627066069e-02
+15                                     1.2832542667643096e-03
+16                                     1.4000686519456518e-02
+17                                     2.2611879648047811e-02
+$End
+$Geometry
+   &GeometryIndex 4
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.276440850997    0.046762220664   -0.695694969052
+              H      1.555380391737   -0.146077285057    0.515211848427
+              H     -0.933286617020    1.048314723421    0.338204048822
+              O     -2.421286957929   -4.321118766096    0.091006264401
+              H     -1.445222748945   -2.927030011603   -0.509652436612
+              H     -2.664459485656   -5.584006280635   -1.142334360432
+$End
+$SCF_Energy
+   &GeometryIndex 4
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287058238088071e+02
+$End
+$DFT_Energy
+   &GeometryIndex 4
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4219912859206346e+01
+   &ECORR [&Type "Double"]      -8.8158726612845062e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5101500125334796e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287058238088071e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 4
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       7.7854449636084039e-02
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      3.9414972225977243e-02
+1                                     -2.2709511181441572e-02
+2                                     -5.6220362098574062e-03
+3                                     -3.3295809848015279e-02
+4                                      9.1609643240375266e-03
+5                                     -1.6508016183516633e-02
+6                                     -7.7369094163631524e-03
+7                                      9.7267918839096940e-03
+8                                      2.1216322636173013e-02
+9                                      1.2148933641098841e-02
+10                                     2.0269534786878773e-03
+11                                    -3.1073659776251206e-02
+12                                    -9.5817168773181804e-03
+13                                    -8.0053560371664279e-03
+14                                     1.3862840255485745e-02
+15                                    -9.4946974744092305e-04
+16                                     9.8001575135751307e-03
+17                                     1.8124549257794526e-02
+$End
+$Geometry
+   &GeometryIndex 5
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.261105018306    0.051846467317   -0.679490137927
+              H      1.610788252668   -0.117526438926    0.513387403805
+              H     -0.953787604868    0.973094735946    0.357168550241
+              O     -2.476666402517   -4.262006288012    0.073210940011
+              H     -1.429787795590   -2.902041704293   -0.568999996580
+              H     -2.644086034814   -5.626522171339   -1.098536363994
+$End
+$SCF_Energy
+   &GeometryIndex 5
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287293350107524e+02
+$End
+$DFT_Energy
+   &GeometryIndex 5
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4209514366763377e+01
+   &ECORR [&Type "Double"]      -8.8121683144636243e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5090731198209740e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287293350107524e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 5
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.4288026801059392e-02
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.1495793650926529e-02
+1                                     -1.0204526344180120e-02
+2                                     -9.9607075199679151e-03
+3                                     -1.5047085103321062e-02
+4                                      5.2241587646590197e-03
+5                                     -1.3452835938863872e-03
+6                                      1.8895475460764533e-03
+7                                      8.0857733102217277e-04
+8                                      1.0677895538536264e-02
+9                                      7.5205731842856033e-03
+10                                     3.5151952190583605e-04
+11                                    -1.5700895501322643e-02
+12                                    -2.5169803589148443e-03
+13                                     3.5025347040068544e-03
+14                                     8.2616906308759508e-03
+15                                    -3.3418489687171565e-03
+16                                     3.1773597101289464e-04
+17                                     8.0673004189110997e-03
+$End
+$Geometry
+   &GeometryIndex 6
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.266602507818    0.072984469203   -0.657809168615
+              H      1.675019266307   -0.083089036657    0.502228081917
+              H     -0.977001551893    0.941072653262    0.372126955875
+              O     -2.542742240875   -4.236444799767    0.056816096522
+              H     -1.432339042529   -2.921262459232   -0.605872172007
+              H     -2.621973505643   -5.656416226115   -1.070749398137
+$End
+$SCF_Energy
+   &GeometryIndex 6
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287407607971377e+02
+$End
+$DFT_Energy
+   &GeometryIndex 6
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202656969181982e+01
+   &ECORR [&Type "Double"]      -8.8075916774427898e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5083416136926260e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287407607971377e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 6
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.9311416298463200e-02
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -9.4009861681640036e-04
+1                                     -4.4460182941411797e-03
+2                                     -1.0716246024223719e-02
+3                                     -2.6254046239427009e-03
+4                                      2.0386182364117121e-03
+5                                      4.9074842957612941e-03
+6                                      2.2476872930927150e-03
+7                                     -1.0909975803573974e-03
+8                                      5.3982619276645716e-03
+9                                      3.6030018419240806e-03
+10                                    -1.4109618101890153e-03
+11                                    -7.8650269131425588e-03
+12                                     7.0535951105024641e-04
+13                                     6.5964011635837871e-03
+14                                     3.9741821209842709e-03
+15                                    -2.9905454710755751e-03
+16                                    -1.6870417473957844e-03
+17                                     4.3013445717618448e-03
+$End
+$Geometry
+   &GeometryIndex 7
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.284426477623    0.103163582811   -0.632353640596
+              H      1.735353629247   -0.044655055397    0.483788529558
+              H     -0.990915827041    0.936308092220    0.383272147889
+              O     -2.616238280963   -4.232037648730    0.043884228922
+              H     -1.450484874688   -2.965180320568   -0.623292193273
+              H     -2.594575690994   -5.680754049642   -1.058558676944
+$End
+$SCF_Energy
+   &GeometryIndex 7
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287483253420035e+02
+$End
+$DFT_Energy
+   &GeometryIndex 7
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4199412974327206e+01
+   &ECORR [&Type "Double"]      -8.8034119276732470e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5079754167094531e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287483253420035e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 7
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.1741769903611570e-02
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -3.4547959586136087e-03
+1                                     -1.2549888041217261e-03
+2                                     -7.1873335191409149e-03
+3                                      2.9898917572451778e-03
+4                                     -1.8770797638688330e-04
+5                                      4.5813937458706044e-03
+6                                     -3.7289258938819070e-04
+7                                     -9.3919808316013376e-04
+8                                      2.3311444573823614e-03
+9                                      4.0718731370326111e-04
+10                                    -6.3825300343160751e-04
+11                                    -1.7365026056676836e-03
+12                                     1.6847630971677241e-03
+13                                     4.7941871382736201e-03
+14                                     7.5315140886293708e-04
+15                                    -1.2541536927852112e-03
+16                                    -1.7740392997640519e-03
+17                                     1.2581464919926288e-03
+$End
+$Geometry
+   &GeometryIndex 8
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.304956494306    0.132739788367   -0.616514860072
+              H      1.766280618351   -0.011774927491    0.472590995246
+              H     -0.982285691214    0.959007201523    0.389135823420
+              O     -2.663370819277   -4.251917503195    0.036404630588
+              H     -1.475134022689   -3.008368768619   -0.623709339168
+              H     -2.582881146293   -5.702841189892   -1.061166854459
+$End
+$SCF_Energy
+   &GeometryIndex 8
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287510152274479e+02
+$End
+$DFT_Energy
+   &GeometryIndex 8
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4200387732714940e+01
+   &ECORR [&Type "Double"]      -8.8012427122644321e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5080512003941383e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287510152274479e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 8
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       4.4916751169590419e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      4.0189690654631252e-04
+1                                     -8.1985929334962848e-05
+2                                     -2.6710468554384525e-03
+3                                      1.0797818681211324e-03
+4                                     -6.7298788303211954e-04
+5                                      1.1037409192292125e-03
+6                                     -1.8422409120277261e-03
+7                                     -5.9062553908420523e-04
+8                                      1.3217560539379725e-03
+9                                     -5.6842872096171670e-04
+10                                     9.0829352625894366e-05
+11                                     5.5912658773166202e-05
+12                                     8.8827249166184563e-04
+13                                     1.7199357219652711e-03
+14                                    -2.4273426005461118e-04
+15                                     4.0718299375680847e-05
+16                                    -4.6516574642707642e-04
+17                                     4.3237146915986457e-04
+$End
+$Geometry
+   &GeometryIndex 9
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.318091861622    0.152922050399   -0.610454368361
+              H      1.778215412674    0.012418470053    0.470324327982
+              H     -0.966083552243    0.983989164613    0.393063651631
+              O     -2.684597274077   -4.273754136300    0.030865468256
+              H     -1.492417409079   -3.035545468544   -0.621534532641
+              H     -2.585643605713   -5.723185479526   -1.065524151311
+$End
+$SCF_Energy
+   &GeometryIndex 9
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287516835711881e+02
+$End
+$DFT_Energy
+   &GeometryIndex 9
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201777830609450e+01
+   &ECORR [&Type "Double"]      -8.8001870429103879e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081796534900489e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287516835711881e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 9
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       4.0994587445968437e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      2.9432420497032333e-03
+1                                      3.9262069215677264e-04
+2                                     -4.3891227438980218e-04
+3                                     -1.4688630955271842e-03
+4                                     -4.1900959153262640e-04
+5                                     -8.5774130938340298e-04
+6                                     -1.5196521625938098e-03
+7                                     -6.8668719475015183e-04
+8                                      1.0505271696899521e-03
+9                                     -1.2261497866750126e-04
+10                                     3.7764350606048214e-04
+11                                    -3.4411658731856032e-04
+12                                    -1.1060698983594852e-04
+13                                     3.7814555035597941e-05
+14                                    -3.0989993155663975e-05
+15                                     2.7849510729153690e-04
+16                                     2.9761801216846018e-04
+17                                     6.2123298066885102e-04
+$End
+$Geometry
+   &GeometryIndex 10
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.324757697873    0.164730471796   -0.607892955734
+              H      1.785412745267    0.030139830324    0.470617122492
+              H     -0.952698733643    1.002513743730    0.396732839734
+              O     -2.696440582809   -4.288934916704    0.025542059219
+              H     -1.502797227365   -3.051978164931   -0.620773177099
+              H     -2.590668466138   -5.739626363521   -1.067485493056
+$End
+$SCF_Energy
+   &GeometryIndex 10
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287519197505685e+02
+$End
+$DFT_Energy
+   &GeometryIndex 10
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202243436411614e+01
+   &ECORR [&Type "Double"]      -8.7993734384231015e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082180780253925e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287519197505685e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 10
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       4.8076193317531215e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      3.2691221541369907e-03
+1                                      6.8948987973069253e-04
+2                                     -1.3187506291356677e-04
+3                                     -2.2646310727372776e-03
+4                                     -1.8519699249893579e-04
+5                                     -1.0975067135307881e-03
+6                                     -8.7000546878573948e-04
+7                                     -8.5364926284667297e-04
+8                                      9.8989245272082527e-04
+9                                      3.4952842809932161e-04
+10                                     4.6049959146830799e-04
+11                                    -8.9279989979923480e-04
+12                                    -6.7384173805465353e-04
+13                                    -6.3062144437209255e-04
+14                                     2.7427914900393646e-04
+15                                     1.8982762380940002e-04
+16                                     5.1947820560321878e-04
+17                                     8.5801005998700774e-04
+$End
+$Geometry
+   &GeometryIndex 11
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.328001506434    0.171605992173   -0.605635227600
+              H      1.791726555291    0.045157435502    0.470747291905
+              H     -0.940669080134    1.019388054596    0.400249803023
+              O     -2.706510087010   -4.300948789573    0.020275325922
+              H     -1.510633703277   -3.064530835036   -0.620001360805
+              H     -2.594349758120   -5.753827256969   -1.068895436889
+$End
+$SCF_Energy
+   &GeometryIndex 11
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287520969067987e+02
+$End
+$DFT_Energy
+   &GeometryIndex 11
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202184075961943e+01
+   &ECORR [&Type "Double"]      -8.7986096029996630e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082045036261910e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287520969067987e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 11
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       4.5990462543102524e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      2.7203522538323081e-03
+1                                      8.9034215477130918e-04
+2                                     -5.3292159899664959e-04
+3                                     -2.2382869626404178e-03
+4                                     -3.5281228055357439e-06
+5                                     -6.8357996790757714e-04
+6                                     -2.3612956568092036e-04
+7                                     -9.8207582017903472e-04
+8                                      9.9832767414273493e-04
+9                                      6.0624879066323301e-04
+10                                     5.1207332949284451e-04
+11                                    -1.1865812159101430e-03
+12                                    -9.3884510138342314e-04
+13                                    -9.3092963799776274e-04
+14                                     4.4180409829756850e-04
+15                                     8.6660510548033226e-05
+16                                     5.1411806866402676e-04
+17                                     9.6295099480395163e-04
+$End
+$Geometry
+   &GeometryIndex 12
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.328347329973    0.174098774615   -0.601922502400
+              H      1.798483838031    0.060484695358    0.469633006853
+              H     -0.926668880493    1.040923088227    0.403765855817
+              O     -2.718004628260   -4.313488790124    0.014302987447
+              H     -1.518521373505   -3.076878563594   -0.617578907483
+              H     -2.596070852563   -5.768294603789   -1.071460044679
+$End
+$SCF_Energy
+   &GeometryIndex 12
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287523363794767e+02
+$End
+$DFT_Energy
+   &GeometryIndex 12
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201829009685863e+01
+   &ECORR [&Type "Double"]      -8.7978262808394048e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081611637769804e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287523363794767e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 12
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       4.1932903761494160e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.8067715922405088e-03
+1                                      9.5134483463617248e-04
+2                                     -1.2925668781382793e-03
+3                                     -1.8773876553148938e-03
+4                                      1.9617583007486977e-04
+5                                      2.3157961129255389e-05
+6                                      3.8462743582137748e-04
+7                                     -1.0250081607482281e-03
+8                                      1.0980723464901754e-03
+9                                      6.6929114829053504e-04
+10                                     5.6775724381786380e-04
+11                                    -1.2343073051442610e-03
+12                                    -1.0039129497061150e-03
+13                                    -1.0945707829702056e-03
+14                                     4.5383934586443186e-04
+15                                     2.0610352062210013e-05
+16                                     4.0430100366023458e-04
+17                                     9.5180451420037726e-04
+$End
+$Geometry
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.323272813488    0.168546653677   -0.593610243983
+              H      1.806844126154    0.078742265447    0.465252910524
+              H     -0.905803233339    1.076814243252    0.407051542387
+              O     -2.734065606866   -4.330259904661    0.006109651334
+              H     -1.528598016726   -3.091532838649   -0.610408275181
+              H     -2.594084649527   -5.785465818371   -1.077655189526
+$End
+$SCF_Energy
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287527680995228e+02
+$End
+$DFT_Energy
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201196679876183e+01
+   &ECORR [&Type "Double"]      -8.7970117296519446e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5080897852841378e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287527680995228e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       4.2634725827951072e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      5.8067786906289970e-04
+1                                      6.8726605816664399e-04
+2                                     -2.4454850472384604e-03
+3                                     -1.3005381510561298e-03
+4                                      5.1778731957722798e-04
+5                                      9.9278506425989899e-04
+6                                      1.0407405477322051e-03
+7                                     -8.7678366023574705e-04
+8                                      1.3834281108654478e-03
+9                                      5.1522122091918199e-04
+10                                     6.5382413268205708e-04
+11                                    -1.0047520189904457e-03
+12                                    -8.5231271348604198e-04
+13                                    -1.2074861742943643e-03
+14                                     2.5272575583336343e-04
+15                                     1.6211146350975092e-05
+16                                     2.2539228767304298e-04
+17                                     8.2129811950532039e-04
+$End
+$Geometry
+   &GeometryIndex 14
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.308970864970    0.148690082258   -0.578603930086
+              H      1.813597714705    0.092321484353    0.455591439357
+              H     -0.881741683693    1.123481288317    0.406974552226
+              O     -2.750299425170   -4.346738761825   -0.002465967453
+              H     -1.537793411206   -3.102564467690   -0.596328524177
+              H     -2.585168626423   -5.798345024720   -1.088427174311
+$End
+$SCF_Energy
+   &GeometryIndex 14
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287533913665990e+02
+$End
+$DFT_Energy
+   &GeometryIndex 14
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4200544105147401e+01
+   &ECORR [&Type "Double"]      -8.7967047846278801e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5080214583610189e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287533913665990e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 14
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       5.1078836202993272e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -3.7373283225425324e-04
+1                                     -1.9467510469378668e-04
+2                                     -3.5663224167818419e-03
+3                                     -8.0899036283629822e-04
+4                                      9.3302394729121926e-04
+5                                      1.7619116383844058e-03
+6                                      1.3748898329901671e-03
+7                                     -3.4242447078750016e-04
+8                                      1.8965721061411367e-03
+9                                      1.2715946826133417e-04
+10                                     7.4845198022383680e-04
+11                                    -5.1034592460685868e-04
+12                                    -4.3151489453224778e-04
+13                                    -1.2276968054537873e-03
+14                                    -1.9286271051538462e-04
+15                                     1.1218868598421999e-04
+16                                     8.3320424952681993e-05
+17                                     6.1104729959796100e-04
+$End
+$Geometry
+   &GeometryIndex 15
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.287230891017    0.116870556211   -0.558836593151
+              H      1.815315626035    0.091742426201    0.441532832776
+              H     -0.865202318174    1.163136471043    0.401024243281
+              O     -2.759087593725   -4.354129802525   -0.008243770454
+              H     -1.540873034347   -3.102447972227   -0.578134692309
+              H     -2.569818137621   -5.798327078010   -1.100601624587
+$End
+$SCF_Energy
+   &GeometryIndex 15
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287540923284831e+02
+$End
+$DFT_Energy
+   &GeometryIndex 15
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4200413417792465e+01
+   &ECORR [&Type "Double"]      -8.7974617536920685e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5080159593161671e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287540923284831e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 15
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       5.5095255146948704e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -4.6481303885289454e-04
+1                                     -1.3870003626605953e-03
+2                                     -3.7224547680289599e-03
+3                                     -7.4687401633774519e-04
+4                                      1.1468804422909602e-03
+5                                      1.7070258567162266e-03
+6                                      1.1127667086214543e-03
+7                                      4.4854260207347063e-04
+8                                      2.2850637340345870e-03
+9                                     -2.9982798992875259e-04
+10                                     8.2714125252614235e-04
+11                                    -7.6189693171135886e-07
+12                                     1.2396381742876827e-04
+13                                    -1.1432538846682383e-03
+14                                    -7.2206942190553014e-04
+15                                     2.7478442575146200e-04
+16                                     1.0768991090662206e-04
+17                                     4.5319648152289393e-04
+$End
+$Geometry
+   &GeometryIndex 16
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.268010324448    0.087427866232   -0.540231162538
+              H      1.814316659766    0.079330817247    0.427490010121
+              H     -0.863699258962    1.180912075294    0.391767706631
+              O     -2.759145318856   -4.350246758476   -0.010825911754
+              H     -1.537091522284   -3.092751309272   -0.562653529591
+              H     -2.554825450928   -5.787828090332   -1.108806717314
+$End
+$SCF_Energy
+   &GeometryIndex 16
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287546734922068e+02
+$End
+$DFT_Energy
+   &GeometryIndex 16
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201119789454282e+01
+   &ECORR [&Type "Double"]      -8.7990488622397234e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081024675678254e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287546734922068e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 16
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       4.3771791978062828e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      3.6545614939338666e-04
+1                                     -1.7963838658226483e-03
+2                                     -2.1781008901227694e-03
+3                                     -1.2193137822032463e-03
+4                                      7.9719635292834976e-04
+5                                      6.1615657602864804e-04
+6                                      4.1889687912669005e-04
+7                                      8.5242608568966705e-04
+8                                      1.9578252762810222e-03
+9                                     -4.5454059222460597e-04
+10                                     8.6246978156441501e-04
+11                                     1.8010717458399883e-04
+12                                     5.1844512922957775e-04
+13                                    -1.0030318689565054e-03
+14                                    -1.0541737600891776e-03
+15                                     3.7105612522697964e-04
+16                                     2.8732346857723856e-04
+17                                     4.7818560287060663e-04
+$End
+$Geometry
+   &GeometryIndex 17
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.261930078477    0.077119497239   -0.527995053410
+              H      1.818167470680    0.076426061323    0.418852281584
+              H     -0.865401007665    1.188285766914    0.386786207342
+              O     -2.761551612190   -4.349426303267   -0.014782702120
+              H     -1.536306258381   -3.089650013166   -0.554294813643
+              H     -2.549273237736   -5.785910408350   -1.111825524199
+$End
+$SCF_Energy
+   &GeometryIndex 17
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287549168073002e+02
+$End
+$DFT_Energy
+   &GeometryIndex 17
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201914962739945e+01
+   &ECORR [&Type "Double"]      -8.7998737585545039e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081902338595395e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287549168073002e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 17
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.6079938994031790e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.3170604467700464e-03
+1                                     -1.3325488093005045e-03
+2                                     -4.2052013134069588e-04
+3                                     -1.7586467974827213e-03
+4                                      3.0575861862849451e-04
+5                                     -4.8657375632263355e-04
+6                                     -9.8218855102805147e-05
+7                                      7.6509632746143974e-04
+8                                      1.3412339404667573e-03
+9                                     -2.4560677393251074e-04
+10                                     7.7577158750608000e-04
+11                                    -9.6213397857453087e-05
+12                                     5.1972425714011394e-04
+13                                    -9.2502871274288689e-04
+14                                    -1.0114830857184676e-03
+15                                     2.6568763410265289e-04
+16                                     4.1095092402806954e-04
+17                                     6.7355639820193547e-04
+$End
+$Geometry
+   &GeometryIndex 18
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.259973665775    0.073243445742   -0.516546026637
+              H      1.825923592086    0.084729753777    0.411623371579
+              H     -0.860236337303    1.201750705260    0.384497469830
+              O     -2.769984811549   -4.355900540246   -0.021653568574
+              H     -1.541102411670   -3.094038127971   -0.546075532351
+              H     -2.547008264154   -5.792940635868   -1.115105318292
+$End
+$SCF_Energy
+   &GeometryIndex 18
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287550408747640e+02
+$End
+$DFT_Energy
+   &GeometryIndex 18
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202320703924229e+01
+   &ECORR [&Type "Double"]      -8.7999486983824826e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082315573762477e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287550408747640e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 18
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.7907832556849162e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.7800252470464850e-03
+1                                     -9.6869845627822748e-04
+2                                      4.7344603921251061e-04
+3                                     -2.0257623318822582e-03
+4                                      7.4399176403135321e-05
+5                                     -1.0088745075534922e-03
+6                                     -2.7553675187474980e-04
+7                                      6.9361022387773308e-04
+8                                      9.9045184925813934e-04
+9                                      9.4698615169419575e-05
+10                                     7.0392076635658607e-04
+11                                    -4.9271278763518556e-04
+12                                     3.4899600294785449e-04
+13                                    -9.2720443940819131e-04
+14                                    -8.3517738045706114e-04
+15                                     7.7579124082464285e-05
+16                                     4.2397266128466060e-04
+17                                     8.7286675616091158e-04
+$End
+$Geometry
+   &GeometryIndex 19
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.259058388220    0.069629956031   -0.502768406935
+              H      1.837523426657    0.100895647814    0.402837771774
+              H     -0.850780670430    1.219093854989    0.382547343267
+              O     -2.784121635745   -4.366490749968   -0.031499232663
+              H     -1.550185392704   -3.102034536262   -0.534588730574
+              H     -2.543928682815   -5.804249571909   -1.119788349313
+$End
+$SCF_Energy
+   &GeometryIndex 19
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287551576772080e+02
+$End
+$DFT_Energy
+   &GeometryIndex 19
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202553151794827e+01
+   &ECORR [&Type "Double"]      -8.7997075424814453e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082523906042972e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287551576772080e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 19
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.7757030246945993e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.6940441597964734e-03
+1                                     -5.2806357282045302e-04
+2                                      1.0037635014784607e-03
+3                                     -1.9779798572456542e-03
+4                                     -3.6529071418265387e-05
+5                                     -1.1699904699780383e-03
+6                                     -1.6640977865597928e-04
+7                                      4.8789998588494310e-04
+8                                      6.3772053736471657e-04
+9                                      5.0625814323021490e-04
+10                                     6.9200452755364961e-04
+11                                    -8.9771756486312082e-04
+12                                     7.5053424087950793e-05
+13                                    -9.9208641040865464e-04
+14                                    -6.1267111777224548e-04
+15                                    -1.3096619152966685e-04
+16                                     3.7677447437206579e-04
+17                                     1.0388950957143095e-03
+$End
+$Geometry
+   &GeometryIndex 20
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.259027621833    0.064434112254   -0.489565686690
+              H      1.849839284255    0.119753790269    0.393694319401
+              H     -0.841211306197    1.233432164829    0.380284968996
+              O     -2.800168247457   -4.377181451115   -0.041398489925
+              H     -1.560943657366   -3.109374498403   -0.520643356019
+              H     -2.538978261884   -5.814219517141   -1.125631360207
+$End
+$SCF_Energy
+   &GeometryIndex 20
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287552702846401e+02
+$End
+$DFT_Energy
+   &GeometryIndex 20
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202581171773726e+01
+   &ECORR [&Type "Double"]      -8.7993583836705203e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082517010140778e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287552702846401e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 20
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.5195582830334715e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.3198711725474627e-03
+1                                     -2.1613143409537905e-04
+2                                      1.1560345265851368e-03
+3                                     -1.7305493239404002e-03
+4                                     -2.9111633733091245e-05
+5                                     -1.0750955055819356e-03
+6                                      4.7581787129657993e-05
+7                                      2.7238254289793651e-04
+8                                      3.9725650478764085e-04
+9                                      7.6184797505599033e-04
+10                                     6.7417834403761187e-04
+11                                    -1.1161840048963256e-03
+12                                    -1.2531681657040883e-04
+13                                    -9.9318584933336118e-04
+14                                    -4.6521493951810072e-04
+15                                    -2.7343489710913299e-04
+16                                     2.9186795562854972e-04
+17                                     1.1032033981556721e-03
+$End
+$Geometry
+   &GeometryIndex 21
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.260697018993    0.054774115377   -0.474412796001
+              H      1.865352299188    0.144689967998    0.381777865182
+              H     -0.832104078946    1.243427321529    0.376256683470
+              O     -2.821015874407   -4.388665228010   -0.052796999959
+              H     -1.575603196567   -3.115446804987   -0.499543343817
+              H     -2.529760735078   -5.821934771214   -1.134541013319
+$End
+$SCF_Energy
+   &GeometryIndex 21
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287554313470284e+02
+$End
+$DFT_Energy
+   &GeometryIndex 21
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202550774194341e+01
+   &ECORR [&Type "Double"]      -8.7989879861668463e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082449572811026e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287554313470284e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 21
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.1429366000078124e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      8.6451242301155418e-04
+1                                      2.1899928753316145e-05
+2                                      1.1563099195247561e-03
+3                                     -1.3946159177813111e-03
+4                                      5.3562324053151554e-05
+5                                     -8.8659942962496241e-04
+6                                      2.8801710131334812e-04
+7                                      1.5798832064678470e-05
+8                                      1.9815504449818833e-04
+9                                      8.8761513824081595e-04
+10                                     6.4375880179865300e-04
+11                                    -1.1735458354383832e-03
+12                                    -2.9615089792200955e-04
+13                                    -9.1256427572480869e-04
+14                                    -3.6626783953265518e-04
+15                                    -3.4937793402903955e-04
+16                                     1.7754431979086216e-04
+17                                     1.0719481218468274e-03
+$End
+$Geometry
+   &GeometryIndex 22
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.265325587999    0.040059599993   -0.461768830029
+              H      1.880698422913    0.170813813678    0.369493405040
+              H     -0.828769174961    1.240168216222    0.370168685253
+              O     -2.841802268973   -4.396620027721   -0.062199739256
+              H     -1.591342448076   -3.116079864346   -0.473143764073
+              H     -2.516544685718   -5.821497137133   -1.145809361378
+$End
+$SCF_Energy
+   &GeometryIndex 22
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287556329240468e+02
+$End
+$DFT_Energy
+   &GeometryIndex 22
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202427601044779e+01
+   &ECORR [&Type "Double"]      -8.7987735778853304e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082304958833312e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287556329240468e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 22
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.7651920405892074e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      7.0160660572005096e-04
+1                                      5.2452718830503509e-05
+2                                      1.0674201162604868e-03
+3                                     -1.1708046467175659e-03
+4                                      1.7186536305362383e-04
+5                                     -7.5745913114591557e-04
+6                                      3.6682757976691516e-04
+7                                     -1.7656603072432886e-04
+8                                      1.1962540256110765e-04
+9                                      8.0384225171242774e-04
+10                                     5.6585256834208730e-04
+11                                    -1.0394728463830050e-03
+12                                    -3.9947507547288819e-04
+13                                    -7.2185733831228727e-04
+14                                    -3.4365884980832456e-04
+15                                    -3.0199681342886475e-04
+16                                     1.0825264511460375e-04
+17                                     9.5354528251967441e-04
+$End
+$Geometry
+   &GeometryIndex 23
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.271151550599    0.026599700948   -0.461080868323
+              H      1.887094962320    0.183436943517    0.364700666806
+              H     -0.835768009970    1.220354247781    0.364456246483
+              O     -2.849988129602   -4.395324913842   -0.062693113457
+              H     -1.598815834140   -3.108543286961   -0.453891436387
+              H     -2.506109106024   -5.809678090748   -1.154751099566
+$End
+$SCF_Energy
+   &GeometryIndex 23
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287557924003201e+02
+$End
+$DFT_Energy
+   &GeometryIndex 23
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202341122530722e+01
+   &ECORR [&Type "Double"]      -8.7989538359247321e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082236506123195e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287557924003201e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 23
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.5058398564222826e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.0324921782664392e-03
+1                                     -2.6129639399025129e-04
+2                                      8.4628491918070647e-04
+3                                     -1.1272589357625984e-03
+4                                      2.3877233913625201e-04
+5                                     -7.4510608966084357e-04
+6                                      7.9713783326385013e-05
+7                                     -1.0296965127598590e-04
+8                                      2.7239018114512403e-04
+9                                      5.6227627699784177e-04
+10                                     4.6935136106619410e-04
+11                                    -8.0789481734094837e-04
+12                                    -3.9819177275932094e-04
+13                                    -4.8447781996829864e-04
+14                                    -3.8944207820956062e-04
+15                                    -1.4903162792102853e-04
+16                                     1.4062009056825531e-04
+17                                     8.2376785919477391e-04
+$End
+$Geometry
+   &GeometryIndex 24
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.274204289770    0.021258248318   -0.470711658768
+              H      1.882825683076    0.179635601724    0.368894108757
+              H     -0.845034982599    1.200491754755    0.361759525907
+              O     -2.844352920296   -4.389239428699   -0.055775742596
+              H     -1.596389140716   -3.099270956861   -0.448805235923
+              H     -2.503687496051   -5.796030618543   -1.158620601821
+$End
+$SCF_Energy
+   &GeometryIndex 24
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287558644127722e+02
+$End
+$DFT_Energy
+   &GeometryIndex 24
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202267915834222e+01
+   &ECORR [&Type "Double"]      -8.7992870362193687e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082196619456159e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287558644127722e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 24
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.7570401621545117e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.4819116924529169e-03
+1                                     -8.1242562239344784e-04
+2                                      4.1945942093335464e-04
+3                                     -1.2593686137453708e-03
+4                                      3.3588857073078501e-04
+5                                     -7.1005044722548261e-04
+6                                     -2.3364121122632087e-04
+7                                      1.7861470249946887e-04
+8                                      6.2080677166531650e-04
+9                                      4.0152927792747040e-04
+10                                     4.0796267125993088e-04
+11                                    -6.8461119872492704e-04
+12                                    -3.5837459279289274e-04
+13                                    -3.4637900974104907e-04
+14                                    -4.2690817572979545e-04
+15                                    -3.2056649311953955e-05
+16                                     2.3633861603122863e-04
+17                                     7.8130360309897062e-04
+$End
+$Geometry
+   &GeometryIndex 25
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.275399594905    0.023485170732   -0.480389831812
+              H      1.876572268528    0.171690164241    0.375083718584
+              H     -0.850241698179    1.190332063507    0.361986405047
+              O     -2.836392825708   -4.384793934113   -0.049521131533
+              H     -1.591601980540   -3.094535285324   -0.452090628053
+              H     -2.506169925821   -5.789333578349   -1.158328136677
+$End
+$SCF_Energy
+   &GeometryIndex 25
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287558848487703e+02
+$End
+$DFT_Energy
+   &GeometryIndex 25
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202272905217473e+01
+   &ECORR [&Type "Double"]      -8.7994619941064922e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082219104628123e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287558848487703e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 25
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.0225779328231397e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.6574509241538971e-03
+1                                     -1.0478186760182751e-03
+2                                      1.5452949755201395e-04
+3                                     -1.4037728177861974e-03
+4                                      4.0811407165516206e-04
+5                                     -6.6465953478667128e-04
+6                                     -2.7861628490338797e-04
+7                                      2.8211162361019282e-04
+8                                      8.1504124383824372e-04
+9                                      3.6995564105757328e-04
+10                                     4.0559287738390140e-04
+11                                    -6.7445968960419544e-04
+12                                    -3.4960223582194971e-04
+13                                    -3.3540785102983972e-04
+14                                    -4.1718946688684005e-04
+15                                     4.5846779207145416e-06
+16                                     2.8740788349834734e-04
+17                                     7.8673792275860133e-04
+$End
+$Geometry
+   &GeometryIndex 26
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.275550177357    0.026053474632   -0.484030828617
+              H      1.873792686188    0.168005720319    0.377723884028
+              H     -0.851016680085    1.188859887725    0.362665383118
+              O     -2.833185627313   -4.383773803610   -0.047515953288
+              H     -1.589572796326   -3.093826035745   -0.454556040332
+              H     -2.508002326638   -5.788474642627   -1.157546049353
+$End
+$SCF_Energy
+   &GeometryIndex 26
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287558915093615e+02
+$End
+$DFT_Energy
+   &GeometryIndex 26
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202295620384810e+01
+   &ECORR [&Type "Double"]      -8.7994837423450611e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082243994619315e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287558915093615e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 26
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.1155272516214488e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.6915754734451727e-03
+1                                     -1.0528906300029950e-03
+2                                      1.0932359996718155e-04
+3                                     -1.5157552487953529e-03
+4                                      4.3547380387667575e-04
+5                                     -6.6258527696316794e-04
+6                                     -2.0676917555459418e-04
+7                                      2.6691047266352852e-04
+8                                      8.4980905160936260e-04
+9                                      3.9442816844728612e-04
+10                                     4.1241983233835169e-04
+11                                    -7.1033146473251096e-04
+12                                    -3.5578635070168674e-04
+13                                    -3.5239475155945943e-04
+14                                    -3.8941483509843944e-04
+15                                    -7.6929609789874731e-06
+16                                     2.9048120060309879e-04
+17                                     8.0319889906643738e-04
+$End
+$Geometry
+   &GeometryIndex 27
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.275573860036    0.029785870631   -0.487732912144
+              H      1.870984029839    0.163868470570    0.380299278305
+              H     -0.851079653502    1.188816449374    0.363708501919
+              O     -2.830371219013   -4.383238023778   -0.046088981894
+              H     -1.587661560788   -3.093763337464   -0.456917116470
+              H     -2.509880023387   -5.788624828639   -1.156528374160
+$End
+$SCF_Energy
+   &GeometryIndex 27
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287559021766020e+02
+$End
+$DFT_Energy
+   &GeometryIndex 27
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202356502367682e+01
+   &ECORR [&Type "Double"]      -8.7994774958113431e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082304251948816e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287559021766020e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 27
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.1638099913331311e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.6791308014996037e-03
+1                                     -9.8642639992582715e-04
+2                                      8.9468607937348565e-05
+3                                     -1.6199435758861847e-03
+4                                      4.5338462932051175e-04
+5                                     -6.5883398918190061e-04
+6                                     -9.3168545022170868e-05
+7                                      2.1206071978951968e-04
+8                                      8.5273084864526116e-04
+9                                      4.5001781001818841e-04
+10                                     4.2554840931892379e-04
+11                                    -7.8425798908968170e-04
+12                                    -3.7558535176837604e-04
+13                                    -3.8396810544091831e-04
+14                                    -3.2930501470702922e-04
+15                                    -4.0451241658912007e-05
+16                                     2.7940067782283862e-04
+17                                     8.3019751067975323e-04
+$End
+$Geometry
+   &GeometryIndex 28
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.274959702882    0.034253746444   -0.491603330661
+              H      1.867845827198    0.158491535452    0.382366049481
+              H     -0.850056635990    1.190791949524    0.364921239122
+              O     -2.828415669380   -4.383309140851   -0.045583364561
+              H     -1.586070622640   -3.094055063950   -0.457477558365
+              H     -2.510697168886   -5.789328425924   -1.155882639460
+$End
+$SCF_Energy
+   &GeometryIndex 28
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287559230519682e+02
+$End
+$DFT_Energy
+   &GeometryIndex 28
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202418534853493e+01
+   &ECORR [&Type "Double"]      -8.7994443781626885e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082362972669761e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287559230519682e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 28
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.2065749132727311e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.6196645264191095e-03
+1                                     -8.7942235420770953e-04
+2                                      5.5201303127971890e-05
+3                                     -1.7199602770882061e-03
+4                                      4.6809896613226112e-04
+5                                     -6.4203202270612936e-04
+6                                      5.8575867667942649e-05
+7                                      1.3856035234602326e-04
+8                                      8.4641123024437048e-04
+9                                      5.3942865865741485e-04
+10                                     4.4568937848666820e-04
+11                                    -9.1122394844231347e-04
+12                                    -4.0171863128954377e-04
+13                                    -4.3220758119480451e-04
+14                                    -2.2046502770912968e-04
+15                                    -9.5990246216474950e-05
+16                                     2.5928116995194150e-04
+17                                     8.7210843886845191e-04
+$End
+$Geometry
+   &GeometryIndex 29
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.272851152862    0.039033734038   -0.495392666795
+              H      1.864435818875    0.150601798217    0.382699628409
+              H     -0.847348657972    1.196110743960    0.366090404068
+              O     -2.828892606575   -4.384235719086   -0.047127505300
+              H     -1.585390872600   -3.094481978275   -0.453064500848
+              H     -2.508089401405   -5.790183978161   -1.156464963979
+$End
+$SCF_Energy
+   &GeometryIndex 29
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287559636753195e+02
+$End
+$DFT_Energy
+   &GeometryIndex 29
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202476254310508e+01
+   &ECORR [&Type "Double"]      -8.7993896979354758e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082415224104055e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287559636753195e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 29
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.2099217921349736e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.4804953577614161e-03
+1                                     -6.9949131499813522e-04
+2                                      4.2166861409231871e-06
+3                                     -1.7691931121003868e-03
+4                                      4.5152062001342815e-04
+5                                     -6.0955783821922682e-04
+6                                      2.2402112406863517e-04
+7                                      4.4108395929998157e-05
+8                                      8.1792052614773625e-04
+9                                      6.4439197705032369e-04
+10                                     4.7394900726155376e-04
+11                                    -1.0957032428926539e-03
+12                                    -4.0976560842728715e-04
+13                                    -5.0101098784582909e-04
+14                                    -4.0261532343710549e-05
+15                                    -1.6994983417072118e-04
+16                                     2.3092420657985779e-04
+17                                     9.2338538047020968e-04
+$End
+$Geometry
+   &GeometryIndex 30
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.268777008298    0.039837118669   -0.495770420131
+              H      1.862873671563    0.143152610411    0.378750731980
+              H     -0.843106467894    1.204448494377    0.366013545285
+              O     -2.834191045818   -4.386059599090   -0.051777658360
+              H     -1.587270339367   -3.094484615662   -0.441018848471
+              H     -2.499517393597   -5.790049408011   -1.159456954748
+$End
+$SCF_Energy
+   &GeometryIndex 30
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287560148626056e+02
+$End
+$DFT_Energy
+   &GeometryIndex 30
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202493531252728e+01
+   &ECORR [&Type "Double"]      -8.7993753084155268e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082431062094280e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287560148626056e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 30
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.1872553466562640e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.3955172240098651e-03
+1                                     -5.4255050868479149e-04
+2                                     -3.7611033727458221e-06
+3                                     -1.7759308300208387e-03
+4                                      3.7660701389063099e-04
+5                                     -6.2415881136018703e-04
+6                                      2.7017830985501257e-04
+7                                      8.7382244247646845e-06
+8                                      7.8376593190937482e-04
+9                                      6.5492783062853777e-04
+10                                     4.9379567954082465e-04
+11                                    -1.2163629174500312e-03
+12                                    -3.4027034047220961e-04
+13                                    -5.4636492523402191e-04
+14                                     1.2448122296114528e-04
+15                                    -2.0442229225876851e-04
+16                                     2.0977444159889225e-04
+17                                     9.3603565537933586e-04
+$End
+$Geometry
+   &GeometryIndex 31
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.264807765574    0.035358779757   -0.492674609600
+              H      1.864142224899    0.139810522109    0.372260485270
+              H     -0.840303485063    1.210021595847    0.364583375302
+              O     -2.841814078829   -4.387126883116   -0.057178978542
+              H     -1.590855333161   -3.093373205076   -0.426902595596
+              H     -2.488411660235   -5.787846208826   -1.163347281278
+$End
+$SCF_Energy
+   &GeometryIndex 31
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287560533815525e+02
+$End
+$DFT_Energy
+   &GeometryIndex 31
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202432432706486e+01
+   &ECORR [&Type "Double"]      -8.7994300877810350e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082375441484590e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287560533815525e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 31
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.0450762512156241e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.3997543892509401e-03
+1                                     -5.3821623505762028e-04
+2                                     -1.8452589438888722e-05
+3                                     -1.6654827855979992e-03
+4                                      2.7526287620739318e-04
+5                                     -6.5406892200389755e-04
+6                                      1.0757455314674980e-04
+7                                      8.8912074213187697e-05
+8                                      7.8884901529210905e-04
+9                                      5.1701522948127687e-04
+10                                     4.9502004377120074e-04
+11                                    -1.1677591525681152e-03
+12                                    -2.0688705483720704e-04
+13                                    -5.4479877854807235e-04
+14                                     1.6348256919791748e-04
+15                                    -1.5197442443167647e-04
+16                                     2.2381996701295592e-04
+17                                     8.8794906416828079e-04
+$End
+$Geometry
+   &GeometryIndex 32
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.262675384191    0.029588923018   -0.488614232939
+              H      1.866710994688    0.141115673796    0.367131629083
+              H     -0.839211368551    1.211887415088    0.362976355111
+              O     -2.847528388604   -4.387596677849   -0.060752933289
+              H     -1.594016120491   -3.092376032652   -0.417917697947
+              H     -2.481065068050   -5.785774700708   -1.166082724463
+$End
+$SCF_Energy
+   &GeometryIndex 32
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287560677383163e+02
+$End
+$DFT_Energy
+   &GeometryIndex 32
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202319931518241e+01
+   &ECORR [&Type "Double"]      -8.7994770210175399e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082267633619995e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287560677383163e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 32
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.8895986570314025e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.3923769502494632e-03
+1                                     -6.6173938736166504e-04
+2                                     -8.5772089523705741e-05
+3                                     -1.5038978129873204e-03
+4                                      2.3190928151932758e-04
+5                                     -6.3762052985172346e-04
+6                                     -7.3385787888929910e-05
+7                                      2.0966239175124191e-04
+8                                      8.3086808667187650e-04
+9                                      3.5839323468372930e-04
+10                                     4.7462924822531949e-04
+11                                    -1.0571066158571452e-03
+12                                    -9.4166479277651982e-05
+13                                    -5.0093961257571817e-04
+14                                     1.1765222544139753e-04
+15                                    -7.9320207117018759e-05
+16                                     2.4647803010693914e-04
+17                                     8.3197889943006920e-04
+$End
+$Geometry
+   &GeometryIndex 33
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.262504567506    0.027390415992   -0.486976239409
+              H      1.868227364317    0.142887129572    0.365584224192
+              H     -0.839373846437    1.211532422737    0.362342027547
+              O     -2.849362718134   -4.387690578539   -0.061709665101
+              H     -1.595120769070   -3.092155384381   -0.415627895629
+              H     -2.479309164998   -5.785119404687   -1.166872056044
+$End
+$SCF_Energy
+   &GeometryIndex 33
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287560713299402e+02
+$End
+$DFT_Energy
+   &GeometryIndex 33
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202234637028489e+01
+   &ECORR [&Type "Double"]      -8.7994652719555133e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082181164224041e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287560713299402e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 33
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.7647499914495140e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.3276507142222088e-03
+1                                     -7.1511512038235914e-04
+2                                     -1.4183594721584036e-04
+3                                     -1.3574804926653194e-03
+4                                      2.2324497994777662e-04
+5                                     -5.9323310827968934e-04
+6                                     -1.5518711089887449e-04
+7                                      2.5380690197082667e-04
+8                                      8.4399833729292828e-04
+9                                      3.0649438991361966e-04
+10                                     4.6771473225057023e-04
+11                                    -1.0079928456139808e-03
+12                                    -7.0782380300254966e-05
+13                                    -4.8647571242629861e-04
+14                                     8.8126725928505678e-05
+15                                    -5.0695223556856961e-05
+16                                     2.5682416746708459e-04
+17                                     8.1093681481483881e-04
+$End
+$Geometry
+   &GeometryIndex 34
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.262313968787    0.024440562305   -0.484561715555
+              H      1.870061197776    0.145711240406    0.363690514561
+              H     -0.839157984316    1.211586316674    0.361288167829
+              O     -2.851457911356   -4.388244777765   -0.062761283512
+              H     -1.596545685425   -3.092127270025   -0.412713701464
+              H     -2.477648152281   -5.784521470901   -1.168201586303
+$End
+$SCF_Energy
+   &GeometryIndex 34
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287560763443776e+02
+$End
+$DFT_Energy
+   &GeometryIndex 34
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202229536585042e+01
+   &ECORR [&Type "Double"]      -8.7994893255679929e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082178469141841e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287560763443776e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 34
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.6869598404048165e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.2868582829173997e-03
+1                                     -7.8471777053346070e-04
+2                                     -1.8035910820884959e-04
+3                                     -1.2601555491607297e-03
+4                                      2.3063345138159969e-04
+5                                     -5.6307875935251994e-04
+6                                     -2.1067735489133099e-04
+7                                      2.9378610008845563e-04
+8                                      8.5710251704160245e-04
+9                                      2.5585771910410782e-04
+10                                     4.5339000033075769e-04
+11                                    -9.6097097859154657e-04
+12                                    -4.4420837625291920e-05
+13                                    -4.4997523813122831e-04
+14                                     5.8121309546611821e-05
+15                                    -2.7462363571040260e-05
+16                                     2.5688340784391084e-04
+17                                     7.8918499694469180e-04
+$End
+$Geometry
+   &GeometryIndex 35
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.262576611871    0.021230035822   -0.482035081110
+              H      1.872427111604    0.149426342242    0.361964172117
+              H     -0.839627051561    1.210774578657    0.359717114334
+              O     -2.853405762549   -4.388894666063   -0.063388540443
+              H     -1.597808195298   -3.092255322179   -0.409420289086
+              H     -2.476597280883   -5.783436367785   -1.170096980256
+$End
+$SCF_Energy
+   &GeometryIndex 35
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287560880789536e+02
+$End
+$DFT_Energy
+   &GeometryIndex 35
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202110455875470e+01
+   &ECORR [&Type "Double"]      -8.7994631715665972e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5082056773032130e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287560880789536e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 35
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.5200784601804816e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.1693144282133028e-03
+1                                     -8.4200434163664295e-04
+2                                     -2.4023175170617694e-04
+3                                     -1.0528714830091712e-03
+4                                      2.3030888037077826e-04
+5                                     -4.9698308753415299e-04
+6                                     -2.9386644654014193e-04
+7                                      3.2540561492153119e-04
+8                                      8.5586985366856161e-04
+9                                      2.0554502802916375e-04
+10                                     4.4260639325524598e-04
+11                                    -9.0699201078386915e-04
+12                                    -2.7998882231622391e-05
+13                                    -4.1387336283046916e-04
+14                                     2.4335760432071807e-05
+15                                    -1.2274886752872138e-07
+16                                     2.5755676494554347e-04
+17                                     7.6400121352157568e-04
+$End
+$Geometry
+   &GeometryIndex 36
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.263065759630    0.013685476688   -0.475857887412
+              H      1.877284026863    0.158305789843    0.358306031354
+              H     -0.839902514689    1.210605074565    0.354929908527
+              O     -2.857129146728   -4.391720724886   -0.063952514074
+              H     -1.600355010103   -3.093457812145   -0.400417920298
+              H     -2.475397681788   -5.780573203370   -1.176267222541
+$End
+$SCF_Energy
+   &GeometryIndex 36
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287561248367524e+02
+$End
+$DFT_Energy
+   &GeometryIndex 36
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201922303965421e+01
+   &ECORR [&Type "Double"]      -8.7994245644801139e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081864760413433e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287561248367524e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 36
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.3647462307281289e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.0040530918724033e-03
+1                                     -1.0110244833433091e-03
+2                                     -3.5597193841235830e-04
+3                                     -7.2752954372115597e-04
+4                                      2.5810442406836755e-04
+5                                     -3.9062878354111097e-04
+6                                     -4.4017394123649356e-04
+7                                      4.1636728432273284e-04
+8                                      8.7688608875248486e-04
+9                                      1.1481954659020577e-04
+10                                     4.1032380568126539e-04
+11                                    -8.1784442768789711e-04
+12                                     3.8008788527388315e-06
+13                                    -3.3194503834599320e-04
+14                                    -3.3574941551151039e-05
+15                                     4.5029863745958687e-05
+16                                     2.5817395549812550e-04
+17                                     7.2113398215808977e-04
+$End
+$Geometry
+   &GeometryIndex 37
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.264631708906    0.004519858633   -0.468913289061
+              H      1.882880505752    0.169853057474    0.355619536179
+              H     -0.841911813503    1.209481248341    0.346013692445
+              O     -2.859071378510   -4.396583841111   -0.061369883264
+              H     -1.601387010303   -3.096186684701   -0.386828229232
+              H     -2.477576579158   -5.774239037941   -1.187781431511
+$End
+$SCF_Energy
+   &GeometryIndex 37
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287562067408535e+02
+$End
+$DFT_Energy
+   &GeometryIndex 37
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201675818200286e+01
+   &ECORR [&Type "Double"]      -8.7993553765422827e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081611355854514e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287562067408535e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 37
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.2500621843680015e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      7.0107457128477935e-04
+1                                     -1.1777649213861041e-03
+2                                     -5.2080992215733368e-04
+3                                     -1.7369412438222875e-04
+4                                      2.7589206016154916e-04
+5                                     -2.1960322738939775e-04
+6                                     -6.6751376446100297e-04
+7                                      5.1140661862511538e-04
+8                                      8.7827822259133048e-04
+9                                      1.8907141985435860e-05
+10                                     3.8632423155784620e-04
+11                                    -7.2113619802155471e-04
+12                                     1.8741469563515745e-05
+13                                    -2.6186234422181931e-04
+14                                    -8.9138025064848525e-05
+15                                     1.0248460256948727e-04
+16                                     2.6600429678252935e-04
+17                                     6.7240913288296733e-04
+$End
+$Geometry
+   &GeometryIndex 38
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.268161688982   -0.010374505712   -0.459060934388
+              H      1.888778037478    0.188716589702    0.356255723761
+              H     -0.847050547534    1.207964916764    0.324572195696
+              O     -2.854152311344   -4.408304928130   -0.048887590273
+              H     -1.597396703768   -3.103458597772   -0.361106880588
+              H     -2.490774730629   -5.757698874159   -1.215032118652
+$End
+$SCF_Energy
+   &GeometryIndex 38
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287564344099212e+02
+$End
+$DFT_Energy
+   &GeometryIndex 38
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201336013603520e+01
+   &ECORR [&Type "Double"]      -8.7992860988005162e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081264623483571e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287564344099212e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 38
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.5407644510950659e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      2.9407848433250783e-04
+1                                     -1.4708966948470958e-03
+2                                     -7.5623217962217382e-04
+3                                      5.7699750627854263e-04
+4                                      3.4536038886087694e-04
+5                                      2.1997648404187276e-05
+6                                     -9.7692393034992664e-04
+7                                      6.5807190339242649e-04
+8                                      8.8629072488147220e-04
+9                                     -1.0470906504683741e-04
+10                                     3.4448590367962099e-04
+11                                    -5.9765759362384596e-04
+12                                     4.0310860694087181e-05
+13                                    -1.4538682832584970e-04
+14                                    -1.6324867683405186e-04
+15                                     1.7024603971406427e-04
+16                                     2.6836526474838251e-04
+17                                     6.0885006555996823e-04
+$End
+$Geometry
+   &GeometryIndex 39
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.272824323967   -0.016718182130   -0.456409686401
+              H      1.888044576653    0.200842246158    0.367093911288
+              H     -0.854471971740    1.207946329340    0.299531945811
+              O     -2.836448407656   -4.423021958880   -0.026825554762
+              H     -1.583755393360   -3.114744431473   -0.341366830384
+              H     -2.518627694680   -5.737459402322   -1.245283389997
+$End
+$SCF_Energy
+   &GeometryIndex 39
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287568290751949e+02
+$End
+$DFT_Energy
+   &GeometryIndex 39
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201085074836506e+01
+   &ECORR [&Type "Double"]      -8.7991516869537112e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081000243531877e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287568290751949e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 39
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.7146125591497616e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -9.1889357681243511e-05
+1                                     -1.4389867630792974e-03
+2                                     -8.1445024781121034e-04
+3                                      1.1473552546624743e-03
+4                                      3.4762626194279403e-04
+5                                      2.0056043642872889e-04
+6                                     -1.1305506875760596e-03
+7                                      6.4288589930400208e-04
+8                                      7.7765175554186938e-04
+9                                     -1.7030755427135946e-04
+10                                     3.6245452116624027e-04
+11                                    -5.0010147683657302e-04
+12                                     5.0988090316672618e-05
+13                                    -1.3393586779061883e-04
+14                                    -2.0548105585121990e-04
+15                                     1.9440415856687709e-04
+16                                     2.1995588309878245e-04
+17                                     5.4182058034979441e-04
+$End
+$Geometry
+   &GeometryIndex 40
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.275277715668   -0.013761360060   -0.458029763188
+              H      1.880147881484    0.204379877779    0.382092038582
+              H     -0.855577602458    1.217788980833    0.277390576111
+              O     -2.814129676733   -4.440703660759   -0.004760506602
+              H     -1.567164417864   -3.129216080059   -0.328556299693
+              H     -2.550988466912   -5.721643157040   -1.271395649654
+$End
+$SCF_Energy
+   &GeometryIndex 40
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287573469737040e+02
+$End
+$DFT_Energy
+   &GeometryIndex 40
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201464933313286e+01
+   &ECORR [&Type "Double"]      -8.7991350400067325e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081378437313958e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287573469737040e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 40
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.4745075174904451e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      8.9444287353857010e-05
+1                                     -7.7936522682320319e-04
+2                                     -2.1073862556691969e-04
+3                                      3.8074876370278177e-04
+4                                      2.9044811331936302e-04
+5                                     -9.7887186852024799e-05
+6                                     -5.3841333174903250e-04
+7                                      1.8887998286026830e-04
+8                                      4.7411911773731497e-04
+9                                     -2.0859781161916557e-04
+10                                     4.3236800892096187e-04
+11                                    -4.4645873879234355e-04
+12                                     1.3552883632317325e-04
+13                                    -1.7974794688963014e-04
+14                                    -1.6196261802725598e-04
+15                                     1.4128916734564706e-04
+16                                     4.7416995183707789e-05
+17                                     4.4292804796253193e-04
+$End
+$Geometry
+   &GeometryIndex 41
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.276266820557   -0.009454950245   -0.462203078586
+              H      1.869045225717    0.202956538505    0.398196134394
+              H     -0.855573254707    1.229586739347    0.256846102663
+              O     -2.789732265480   -4.458272580252    0.016117017680
+              H     -1.549565674751   -3.143174742691   -0.317671166657
+              H     -2.582875418151   -5.704796403970   -1.294544613938
+$End
+$SCF_Energy
+   &GeometryIndex 41
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287577883073783e+02
+$End
+$DFT_Energy
+   &GeometryIndex 41
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201891465811812e+01
+   &ECORR [&Type "Double"]      -8.7991624955881742e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081807715370630e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287577883073783e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 41
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.5223460552344621e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      6.0533696549031069e-04
+1                                     -4.0721239341376392e-04
+2                                      2.3567531770890549e-04
+3                                     -6.2660288865351577e-04
+4                                      2.5720043804578971e-04
+5                                     -4.6218719244517370e-04
+6                                     -7.1686284118271937e-05
+7                                      1.7497334359184435e-08
+8                                      3.8320447232370602e-04
+9                                     -1.5061177373276724e-04
+10                                     5.0641787373894610e-04
+11                                    -5.2533950820973785e-04
+12                                     1.8283805423788269e-04
+13                                    -3.3685883849940423e-04
+14                                    -7.1905124058829761e-05
+15                                     6.0725830613735099e-05
+16                                    -1.9564653629455808e-05
+17                                     4.4055203501605633e-04
+$End
+$Geometry
+   &GeometryIndex 42
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.279713135642   -0.009804034676   -0.468326008357
+              H      1.855842218341    0.204703912182    0.422059732746
+              H     -0.864415561659    1.233597223402    0.223701710611
+              O     -2.751747517574   -4.481509373150    0.046353611227
+              H     -1.521183331367   -3.160739160812   -0.299201403254
+              H     -2.630643510198   -5.669403966252   -1.327847247417
+$End
+$SCF_Energy
+   &GeometryIndex 42
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287583007073619e+02
+$End
+$DFT_Energy
+   &GeometryIndex 42
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201825283968422e+01
+   &ECORR [&Type "Double"]      -8.7990941934173894e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081734703310161e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287583007073619e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 42
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.5729280056456462e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      5.8008461059679689e-04
+1                                     -3.9480761090318617e-04
+2                                      1.5115161672973887e-04
+3                                     -5.9143542834314000e-04
+4                                      2.2422416846521603e-04
+5                                     -4.0980482384730954e-04
+6                                     -1.2227248762791687e-04
+7                                      1.1293186388419696e-04
+8                                      3.9837842109298471e-04
+9                                     -1.1554959053267089e-04
+10                                     5.7547981545020763e-04
+11                                    -5.6663036255027999e-04
+12                                     2.2584150779494938e-04
+13                                    -5.3305845057838308e-04
+14                                    -2.2987591759969506e-05
+15                                     2.3331293660373495e-05
+16                                     1.5230147380029813e-05
+17                                     4.4989276035484194e-04
+$End
+$Geometry
+   &GeometryIndex 43
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.285623674835   -0.017761113207   -0.474765768673
+              H      1.836585852688    0.212807787863    0.454414546708
+              H     -0.879513078891    1.230063857422    0.172603132937
+              O     -2.695567810493   -4.517661693805    0.085391357156
+              H     -1.480411289080   -3.184353664010   -0.267056947733
+              H     -2.699151915875   -5.606250573569   -1.373845924839
+$End
+$SCF_Energy
+   &GeometryIndex 43
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287588398025781e+02
+$End
+$DFT_Energy
+   &GeometryIndex 43
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201902040007413e+01
+   &ECORR [&Type "Double"]      -8.7992355837817038e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081825598385583e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287588398025781e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 43
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.7255815338829000e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      6.9020234213191395e-04
+1                                     -3.6920760540454234e-04
+2                                      1.8176989287052581e-04
+3                                     -8.1622932753577793e-04
+4                                      2.1775189730611696e-04
+5                                     -4.4712340611594015e-04
+6                                     -6.2619092671550858e-05
+7                                      1.1790332745495458e-04
+8                                      3.7231834795645180e-04
+9                                     -1.6166429025749052e-04
+10                                     5.7479715461888556e-04
+11                                    -5.0245139936400118e-04
+12                                     3.5343702443457747e-04
+13                                    -6.0561854641127955e-04
+14                                    -8.1945924401694015e-07
+15                                    -3.1267343127217365e-06
+16                                     6.4373688354601999e-05
+17                                     3.9630603221488259e-04
+$End
+$Geometry
+   &GeometryIndex 44
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.291065928036   -0.035981901534   -0.475309914656
+              H      1.813528690868    0.230097435002    0.489883155828
+              H     -0.897869192219    1.224361014772    0.100109139199
+              O     -2.624198774933   -4.575191061447    0.124854707723
+              H     -1.429678776145   -3.218928485254   -0.211946318323
+              H     -2.785282442422   -5.507512400845   -1.430850374216
+$End
+$SCF_Energy
+   &GeometryIndex 44
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287591337326907e+02
+$End
+$DFT_Energy
+   &GeometryIndex 44
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201987480357490e+01
+   &ECORR [&Type "Double"]      -8.7994017887697895e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081927659234468e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287591337326907e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 44
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.9400231690002664e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      9.0110508799510353e-04
+1                                     -2.8546382169153395e-04
+2                                      3.6789661382055638e-04
+3                                     -1.0745694176413356e-03
+4                                      1.2764359739442233e-04
+5                                     -5.7550787879148690e-04
+6                                     -9.2714424872991641e-05
+7                                      1.0114738995925521e-04
+8                                      2.5558127982776291e-04
+9                                     -2.4222405983576056e-04
+10                                     4.9752973545620638e-04
+11                                    -3.3434511905816588e-04
+12                                     5.6048707287623123e-04
+13                                    -5.7505979713670663e-04
+14                                     3.3760026256282605e-05
+15                                    -5.2084321014670559e-05
+16                                     1.3420279179393590e-04
+17                                     2.5261510124890973e-04
+$End
+$Geometry
+   &GeometryIndex 45
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.288614207938   -0.035476346063   -0.473489449727
+              H      1.815468458364    0.230183173067    0.485089504617
+              H     -0.894233659445    1.231709453211    0.099158189398
+              O     -2.628663820584   -4.580579019249    0.123989354338
+              H     -1.433122982662   -3.222474864541   -0.201483523888
+              H     -2.780496770427   -5.506517795732   -1.436523679183
+$End
+$SCF_Energy
+   &GeometryIndex 45
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287591593506579e+02
+$End
+$DFT_Energy
+   &GeometryIndex 45
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4202071213184499e+01
+   &ECORR [&Type "Double"]      -8.7992623663785563e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081997449822355e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287591593506579e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 45
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.8456310106458992e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      8.1192068340496526e-04
+1                                     -1.8658795365292247e-04
+2                                      3.2302656740229585e-04
+3                                     -9.9370923083519358e-04
+4                                      9.6527206482496797e-05
+5                                     -5.3698546208078013e-04
+6                                     -8.3045295265787855e-05
+7                                      9.7853845883844048e-05
+8                                      2.3419667527811716e-04
+9                                     -3.0473232695116259e-04
+10                                     4.7425724791826107e-04
+11                                    -3.3203926245556348e-04
+12                                     6.1796587914517143e-04
+13                                    -6.0414025090738122e-04
+14                                     8.2515180970375857e-05
+15                                    -4.8399772054133483e-05
+16                                     1.2208980037120565e-04
+17                                     2.2928632346197464e-04
+$End
+$Geometry
+   &GeometryIndex 46
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.284577144893   -0.038504871888   -0.468520996974
+              H      1.820636366762    0.233842731543    0.473814899311
+              H     -0.888518051001    1.240264409212    0.098013151099
+              O     -2.638464695158   -4.588644289618    0.121563225390
+              H     -1.441809950814   -3.226393739480   -0.180780826983
+              H     -2.768855381498   -5.503719639075   -1.447349056287
+$End
+$SCF_Energy
+   &GeometryIndex 46
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287591812184215e+02
+$End
+$DFT_Energy
+   &GeometryIndex 46
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201855314116266e+01
+   &ECORR [&Type "Double"]      -8.7989821397494128e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081753528091207e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287591812184215e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 46
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.7195322782314899e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      6.5213139927285113e-04
+1                                     -1.5128944290018764e-04
+2                                      2.0212002571440291e-04
+3                                     -8.9884891357205898e-04
+4                                      1.3002164233889835e-04
+5                                     -4.5576662633142750e-04
+6                                     -1.7145752433389561e-06
+7                                      8.0876525324069526e-05
+8                                      2.3583129556356552e-04
+9                                     -3.2196928733460584e-04
+10                                     4.8603719714673810e-04
+11                                    -3.7965909711557000e-04
+12                                     6.0555950519813884e-04
+13                                    -6.5554871012252214e-04
+14                                     1.8722993875827654e-04
+15                                    -3.5158196429279504e-05
+16                                     1.0990268092675448e-04
+17                                     2.1024448684733854e-04
+$End
+$Geometry
+   &GeometryIndex 47
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.285223665356   -0.037545528102   -0.471058442931
+              H      1.820149732625    0.232817802826    0.475311869686
+              H     -0.889876165792    1.239038084015    0.096820478454
+              O     -2.637038551909   -4.589969723477    0.122306874195
+              H     -1.440833398123   -3.226872644037   -0.177693696606
+              H     -2.770059848972   -5.500623390531   -1.448946687242
+$End
+$SCF_Energy
+   &GeometryIndex 47
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287591857403126e+02
+$End
+$DFT_Energy
+   &GeometryIndex 47
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201666979787644e+01
+   &ECORR [&Type "Double"]      -8.7988512657916473e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081552106366809e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287591857403126e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 47
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.4224249967522595e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      3.6120903615527444e-04
+1                                     -1.9431622159987727e-04
+2                                     -5.3124454817726763e-05
+3                                     -5.0294931722852376e-04
+4                                      1.5091323309433108e-04
+5                                     -2.3269859552049743e-04
+6                                     -9.7852009305815502e-05
+7                                      1.1528631447221827e-04
+8                                      2.4498524315143266e-04
+9                                     -2.9232298719472638e-04
+10                                     4.9850575554055004e-04
+11                                    -4.4221524755916342e-04
+12                                     5.9146569861914799e-04
+13                                    -6.5677098900759900e-04
+14                                     2.6499636478091032e-04
+15                                    -5.9550485931026548e-05
+16                                     8.6381800934287600e-05
+17                                     2.1805671352562173e-04
+$End
+$Geometry
+   &GeometryIndex 48
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.285317422852   -0.039201719808   -0.470949621903
+              H      1.820067152519    0.234001621969    0.474838445883
+              H     -0.890229996305    1.237715995395    0.095260504615
+              O     -2.636256746902   -4.591510583315    0.122693107670
+              H     -1.441077110871   -3.226775787804   -0.173912002307
+              H     -2.770255288110   -5.497384925743   -1.451190038403
+$End
+$SCF_Energy
+   &GeometryIndex 48
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287591887597975e+02
+$End
+$DFT_Energy
+   &GeometryIndex 48
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201706918235907e+01
+   &ECORR [&Type "Double"]      -8.7988925620593983e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081596174441847e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287591887597975e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 48
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.4567631694552094e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      3.8228982734023198e-04
+1                                     -2.3538114269949784e-04
+2                                     -8.4886475984008447e-05
+3                                     -5.4299333797760974e-04
+4                                      1.7995917650539400e-04
+5                                     -2.2954751416331964e-04
+6                                     -7.2446923867819368e-05
+7                                      1.0943959285342197e-04
+8                                      2.6621550857276743e-04
+9                                     -2.6541058825102493e-04
+10                                     4.9112634646062553e-04
+11                                    -5.0022670087895849e-04
+12                                     5.7440062266730929e-04
+13                                    -6.2376587632845260e-04
+14                                     3.0711892037432742e-04
+15                                    -7.5839665459504629e-05
+16                                     7.8621795973843334e-05
+17                                     2.4132628598855232e-04
+$End
+$Geometry
+   &GeometryIndex 49
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.285241356486   -0.041007983450   -0.470740257098
+              H      1.819943998229    0.235077232922    0.474272538739
+              H     -0.890389982407    1.236733548812    0.093551963222
+              O     -2.635258176965   -4.593354313112    0.123068713136
+              H     -1.441582898191   -3.226600166240   -0.169784514970
+              H     -2.770388863968   -5.494003718239   -1.453628047473
+$End
+$SCF_Energy
+   &GeometryIndex 49
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287591932513971e+02
+$End
+$DFT_Energy
+   &GeometryIndex 49
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201791217905566e+01
+   &ECORR [&Type "Double"]      -8.7989541783924285e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081686635744809e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287591932513971e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 49
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.5255767029967702e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      4.0391433096411550e-04
+1                                     -3.0269273767885574e-04
+2                                     -1.3352681938286204e-04
+3                                     -5.7752370071453840e-04
+4                                      2.1790141496349363e-04
+5                                     -2.1843942810406691e-04
+6                                     -5.3287042895366898e-05
+7                                      1.1916031287989570e-04
+8                                      2.9621389737158332e-04
+9                                     -2.0853630276068680e-04
+10                                     5.0319788183629532e-04
+11                                    -5.8635470091639164e-04
+12                                     5.3429576386276878e-04
+13                                    -6.0840933353140114e-04
+14                                     3.6681854653837498e-04
+15                                    -9.8863112665052016e-05
+16                                     7.0842352733135883e-05
+17                                     2.7528852868616283e-04
+$End
+$Geometry
+   &GeometryIndex 50
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.284989131796   -0.042410986583   -0.471162536421
+              H      1.819884129333    0.234897220538    0.473183057894
+              H     -0.890224819721    1.235605677456    0.093502288165
+              O     -2.635052191563   -4.593939851590    0.122886752638
+              H     -1.443554264376   -3.224777607205   -0.166702466773
+              H     -2.768476552286   -5.492529851922   -1.454966699948
+$End
+$SCF_Energy
+   &GeometryIndex 50
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5287592039466196e+02
+$End
+$DFT_Energy
+   &GeometryIndex 50
+   &ListStatus       OUT
+   &NALPHAEL [&Type "Integer"] 10
+   &NBETAEL [&Type "Integer"] 10
+   &NTOTALEL [&Type "Integer"] 20
+   &EEXCHANGE [&Type "Double"]      -1.4201809961750524e+01
+   &ECORR [&Type "Double"]      -8.7990080460813092e-01
+   &ECNL [&Type "Double"]       0.0000000000000000e+00
+   &EXC [&Type "Double"]      -1.5081710766358654e+01
+   &EEMBED [&Type "Double"]       0.0000000000000000e+00
+   &FINALEN [&Type "Double"]      -1.5287592039466196e+02  "No Van der Waals correction"
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 50
+   &ListStatus       OUT
+   &NAtoms [&Type "Integer"] 6
+   &root [&Type "Integer"] 0
+   &gradNorm [&Type "Double"]       1.6529442430629428e-03
+   &grad [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      4.2648880017105706e-04
+1                                     -3.7594741823718247e-04
+2                                     -1.9313049379993119e-04
+3                                     -6.2162013289701612e-04
+4                                      2.6405034513422160e-04
+5                                     -2.0517899257674332e-04
+6                                     -2.1406682248037434e-05
+7                                      1.1911042593629184e-04
+8                                      3.3352528648369906e-04
+9                                     -1.1469704796845948e-04
+10                                     5.2918312475108698e-04
+11                                    -7.3252236147014482e-04
+12                                     4.6109922739828724e-04
+13                                    -6.0036622684911389e-04
+14                                     4.5315944347187886e-04
+15                                    -1.2986422907944675e-04
+16                                     6.3969638120969785e-05
+17                                     3.4414714197639196e-04
+$End

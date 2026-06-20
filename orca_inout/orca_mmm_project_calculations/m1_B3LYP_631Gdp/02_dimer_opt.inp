@@ -1,0 +1,23 @@
+# M1.2: Water dimer geometry optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: 6-31G(d,p)
+# Purpose: obtain optimized (H2O)2 geometry and E_dimer for the M1 interaction-energy calculation.
+#
+# Starting geometry:
+# Internal-coordinate approximation to the quasi-linear hydrogen-bonded water dimer.
+# The initial O...O distance is set to 2.912 A, close to the high-level
+# equilibrium value reported by Klopper et al. and summarized by
+# Mukhopadhyay, Xantheas, and Saykally.
+
+! B3LYP/G 6-31G(d,p) TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+O  1 2 3   2.912000 120.000000 180.000000
+H  4 1 2   0.958000   5.000000   0.000000
+H  4 5 1   0.958000 104.477600 120.000000
+*

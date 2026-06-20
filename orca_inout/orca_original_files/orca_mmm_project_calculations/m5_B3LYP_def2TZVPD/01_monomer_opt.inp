@@ -1,0 +1,30 @@
+# M5.1: Water monomer optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: def2-TZVPD
+#
+# Purpose:
+# Obtain the optimized H2O geometry and E_monomer for the M5 interaction-energy calculation.
+#
+# Difference from M4:
+# M4 used B3LYP/G/def2-TZVP.
+# M5 uses B3LYP/G/def2-TZVPD.
+#
+# This adds diffuse functions to the triple-zeta polarized def2 basis:
+# def2-TZVP  ->  def2-TZVPD
+#
+# The goal is to test whether adding diffuse functions further changes:
+# - monomer energy
+# - dimer geometry
+# - uncorrected interaction energy
+# - CP-SP corrected interaction energy
+# - size of the BSSE correction
+
+! B3LYP/G def2-TZVPD TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

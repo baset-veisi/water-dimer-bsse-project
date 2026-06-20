@@ -1,0 +1,1398 @@
+*************************************************
+******************* ORCA 6.0.1 ******************
+*************************************************
+$Calculation_Status
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &VERSION [&Type "String"] "6.0.1"
+   &PROGNAME [&Type "String"] "ProgMP2"
+   &STATUS [&Type "String"] "NORMAL TERMINATION"
+$End
+$Geometry
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.237028348978    0.039457481676   -0.528739703093
+              H      1.728184785089    0.022293099202    0.515921690726
+              H     -0.791086602813    1.403881324342    0.100986964597
+              O     -2.502286529410   -4.687499690262    0.160696641250
+              H     -1.577607627286   -3.147703593190   -0.209797395388
+              H     -2.726666941374   -5.513584021075   -1.442327802537
+$End
+$SCF_Energy
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212396183781880e+02
+$End
+$Mulliken_Population_Analysis
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] 
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &ATOMICCHARGES [&Type "ArrayOfDoubles", &Dim (6,1)] 
+                                                         0
+
+0                                     -7.1281489798217379e-01
+1                                      3.6384312831121135e-01
+2                                      3.6382393739262076e-01
+3                                     -7.2693955792000509e-01
+4                                      3.7571675893346035e-01
+5                                      3.3637063126484779e-01
+$End
+$Loewdin_Population_Analysis
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] 
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &ATOMICCHARGES [&Type "ArrayOfDoubles", &Dim (6,1)] 
+                                                         0
+
+0                                     -2.9645301077384012e-01
+1                                      1.6738449321679494e-01
+2                                      1.6738124513878916e-01
+3                                     -3.4215770818108382e-01
+4                                      1.5095341013385633e-01
+5                                      1.5289157046547486e-01
+$End
+$Mayer_Population_Analysis
+   &GeometryIndex 1
+   &ListStatus       FIRST
+   &NATOMS [&Type "Integer"] 6 "Total number of atoms"
+   &BONDTHRESH [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &NBONDORDERSPRINT [&Type "Integer"] 4 "The number of bond orders larger than threshold"
+   &BONDORDERS [&Type "ArrayOfDoubles", &Dim (4,1)] "The bond orders"
+                                                         0
+
+0                                      8.7587139047446738e-01
+1                                      8.7586067498521292e-01
+2                                      8.5688523912682657e-01
+3                                      8.9716066922334292e-01
+   &COMPONENTS [&Type "ArrayOfIntegers", &Dim (4,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                           8                           1                           1
+1                                                        0                           8                           2                           1
+2                                                        3                           8                           4                           1
+3                                                        3                           8                           5                           1
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &NA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      8.7128148979821720e+00
+1                                      6.3615687168878843e-01
+2                                      6.3617606260737947e-01
+3                                      8.7269395579200051e+00
+4                                      6.2428324106653943e-01
+5                                      6.6362936873515210e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (6,1)] "Total nuclear charge"
+                                                         0
+
+0                                      8.0000000000000000e+00
+1                                      1.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      8.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                     -7.1281489798217201e-01
+1                                      3.6384312831121157e-01
+2                                      3.6382393739262053e-01
+3                                     -7.2693955792000509e-01
+4                                      3.7571675893346057e-01
+5                                      3.3637063126484790e-01
+   &VA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's total valence"
+                                                         0
+
+0                                      1.7681856438812336e+00
+1                                      8.8204166619383284e-01
+2                                      8.8206388535640812e-01
+3                                      1.7457492092676823e+00
+4                                      8.8654362403708065e-01
+5                                      9.0138052010463343e-01
+   &BVA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      1.7681856438813028e+00
+1                                      8.8204166619383972e-01
+2                                      8.8206388535640667e-01
+3                                      1.7457492092676699e+00
+4                                      8.8654362403708864e-01
+5                                      9.0138052010463854e-01
+   &FA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's free valence"
+                                                         0
+
+0                                      0.0000000000000000e+00
+1                                      0.0000000000000000e+00
+2                                      0.0000000000000000e+00
+3                                      0.0000000000000000e+00
+4                                      0.0000000000000000e+00
+5                                      0.0000000000000000e+00
+$End
+$Mayer_Population_Analysis
+   &GeometryIndex 1
+   &ListStatus       IN
+   &NATOMS [&Type "Integer"] 6 "Total number of atoms"
+   &BONDTHRESH [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &NBONDORDERSPRINT [&Type "Integer"] 4 "The number of bond orders larger than threshold"
+   &BONDORDERS [&Type "ArrayOfDoubles", &Dim (4,1)] "The bond orders"
+                                                         0
+
+0                                      8.3697002920842489e-01
+1                                      8.3695806136120743e-01
+2                                      8.1935612956975701e-01
+3                                      8.5640813675242811e-01
+   &COMPONENTS [&Type "ArrayOfIntegers", &Dim (4,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                           8                           1                           1
+1                                                        0                           8                           2                           1
+2                                                        3                           8                           4                           1
+3                                                        3                           8                           5                           1
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &NA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      8.7078321758776749e+00
+1                                      6.3837455755890504e-01
+2                                      6.3839511689417738e-01
+3                                      8.7222195949800021e+00
+4                                      6.2732968526278399e-01
+5                                      6.6584886942645405e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (6,1)] "Total nuclear charge"
+                                                         0
+
+0                                      8.0000000000000000e+00
+1                                      1.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      8.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                     -7.0783217587767489e-01
+1                                      3.6162544244109496e-01
+2                                      3.6160488310582262e-01
+3                                     -7.2221959498000210e-01
+4                                      3.7267031473721601e-01
+5                                      3.3415113057354595e-01
+   &VA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's total valence"
+                                                         0
+
+0                                      2.0729268702591770e+00
+1                                      8.8761796028359674e-01
+2                                      8.8764372781742151e-01
+3                                      2.0513766847196440e+00
+4                                      8.9281025849122286e-01
+5                                      9.0734506221849298e-01
+   &BVA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      1.6898871497868209e+00
+1                                      8.4267455191353247e-01
+2                                      8.4269490573008032e-01
+3                                      1.6672119748648413e+00
+4                                      8.4828976630670105e-01
+5                                      8.6019542676826988e-01
+   &FA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's free valence"
+                                                         0
+
+0                                      3.8303972047235613e-01
+1                                      4.4943408370064324e-02
+2                                      4.4948822087341134e-02
+3                                      3.8416470985480267e-01
+4                                      4.4520492184521809e-02
+5                                      4.7149635450223104e-02
+$End
+$Mayer_Population_Analysis
+   &GeometryIndex 1
+   &ListStatus       LAST
+   &NATOMS [&Type "Integer"] 6 "Total number of atoms"
+   &BONDTHRESH [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &NBONDORDERSPRINT [&Type "Integer"] 4 "The number of bond orders larger than threshold"
+   &BONDORDERS [&Type "ArrayOfDoubles", &Dim (4,1)] "The bond orders"
+                                                         0
+
+0                                      8.4079463293607526e-01
+1                                      8.4077895745961417e-01
+2                                      8.2337921554290261e-01
+3                                      8.5999353918748389e-01
+   &COMPONENTS [&Type "ArrayOfIntegers", &Dim (4,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                           8                           1                           1
+1                                                        0                           8                           2                           1
+2                                                        3                           8                           4                           1
+3                                                        3                           8                           5                           1
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &NA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      8.6895496579077580e+00
+1                                      6.4445390468456987e-01
+2                                      6.4447734356067787e-01
+3                                      8.7075977061183458e+00
+4                                      6.4224203239274014e-01
+5                                      6.7167935533591439e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (6,1)] "Total nuclear charge"
+                                                         0
+
+0                                      8.0000000000000000e+00
+1                                      1.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      8.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                     -6.8954965790775802e-01
+1                                      3.5554609531543013e-01
+2                                      3.5552265643932213e-01
+3                                     -7.0759770611834583e-01
+4                                      3.5775796760725986e-01
+5                                      3.2832064466408561e-01
+   &VA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's total valence"
+                                                         0
+
+0                                      2.0933078420393612e+00
+1                                      8.9224422624389621e-01
+2                                      8.9228701925185383e-01
+3                                      2.0570936251176977e+00
+4                                      9.1289171268607083e-01
+5                                      9.1092782193158961e-01
+   &BVA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      1.7154425232809734e+00
+1                                      8.4723112116891064e-01
+2                                      8.4726965674833843e-01
+3                                      1.6773810299869485e+00
+4                                      8.6867669716324625e-01
+5                                      8.6367639282426067e-01
+   &FA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's free valence"
+                                                         0
+
+0                                      3.7786531875838786e-01
+1                                      4.5013105074985564e-02
+2                                      4.5017362503515450e-02
+3                                      3.7971259513074906e-01
+4                                      4.4215015522824599e-02
+5                                      4.7251429107328949e-02
+$End
+$MP2_Energies
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212396183781880e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1105285316586124e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263501469098466e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 1
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.2301899178692793e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      5.2697655470847725e-04
+1                                      1.1386681353420039e-03
+2                                      6.1981692698850899e-04
+3                                      6.1831712172269460e-04
+4                                     -1.0163704100564018e-03
+5                                     -2.6526014834984263e-04
+6                                     -1.0945697906008731e-03
+7                                     -7.9906527787991510e-05
+8                                     -5.5708117398346399e-04
+9                                     -1.4090295740069522e-04
+10                                    -4.0674285812808235e-04
+11                                    -5.2953304457079714e-04
+12                                     6.6820652031709254e-04
+13                                     1.4282045492565038e-03
+14                                     9.9426814807811008e-04
+15                                    -5.7802744995783060e-04
+16                                    -1.0638528886250560e-03
+17                                    -2.6221070831598803e-04
+$End
+$Geometry
+   &GeometryIndex 2
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.233880725227    0.033287720713   -0.530532026339
+              H      1.723826236308    0.021173229725    0.514717724985
+              H     -0.789545613193    1.399560712581    0.100814160236
+              O     -2.501370829843   -4.685327579224    0.162707322111
+              H     -1.578186584228   -3.148061429678   -0.207812737703
+              H     -2.721038501087   -5.503788053423   -1.443154047734
+$End
+$SCF_Energy
+   &GeometryIndex 2
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212405806866974e+02
+$End
+$MP2_Energies
+   &GeometryIndex 2
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212405806866974e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1097484792712400e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263503291659686e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 2
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       2.1395164589761962e-03
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      4.4138087815667401e-04
+1                                      9.6402155344920554e-04
+2                                      5.5916360321770636e-04
+3                                      3.0846647262570970e-05
+4                                     -6.4880630014227782e-04
+5                                     -3.2340317065008423e-04
+6                                     -4.7957518914701000e-04
+7                                     -3.7198130781610633e-04
+8                                     -4.1709062144031084e-04
+9                                      3.2874945371084638e-04
+10                                     3.0351710645724547e-04
+11                                    -9.8776233607872355e-04
+12                                    -1.1170128572554616e-04
+13                                    -3.1520672495038982e-06
+14                                     8.0458092924566744e-04
+15                                    -2.0970050421825065e-04
+16                                    -2.4359898477472122e-04
+17                                     3.6451159568087060e-04
+$End
+$Geometry
+   &GeometryIndex 3
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.232424806908    0.030159969636   -0.532355271027
+              H      1.721954498229    0.024000361781    0.514169050579
+              H     -0.786102399273    1.399535659581    0.101230519837
+              O     -2.502964123026   -4.687574518889    0.164908115290
+              H     -1.579838385837   -3.150345489838   -0.205833106426
+              H     -2.717908963816   -5.498931381578   -1.445378912697
+$End
+$SCF_Energy
+   &GeometryIndex 3
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212401128909738e+02
+$End
+$MP2_Energies
+   &GeometryIndex 3
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212401128909738e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1102927244210217e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263504056153948e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 3
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       9.8864202668289165e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      2.4315155066924159e-04
+1                                      4.2103554811637883e-04
+2                                     -4.4048938054375153e-05
+3                                     -1.2982015103222416e-04
+4                                     -2.4606600980249613e-04
+5                                     -5.5310696808929388e-05
+6                                     -1.3218785509959072e-04
+7                                     -2.4822610983221693e-04
+8                                     -6.5292310060666159e-05
+9                                      1.7891336595830809e-04
+10                                     1.7834145122060455e-04
+11                                    -4.6353585011068427e-04
+12                                    -1.6980969873008761e-04
+13                                    -2.1705362198436856e-04
+14                                     3.8721834306208215e-04
+15                                     9.7527874145927548e-06
+16                                     1.1196873993955803e-04
+17                                     2.4096945195092867e-04
+$End
+$Geometry
+   &GeometryIndex 4
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.232662793165    0.030538199647   -0.532607795625
+              H      1.722394646417    0.026511850256    0.514200431822
+              H     -0.784214166168    1.401297287465    0.101562257196
+              O     -2.504299460255   -4.689780982931    0.165358261882
+              H     -1.580862513538   -3.152025037546   -0.205439016104
+              H     -2.718115866437   -5.499696716199   -1.446333743615
+$End
+$SCF_Energy
+   &GeometryIndex 4
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212397146917766e+02
+$End
+$MP2_Energies
+   &GeometryIndex 4
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212397146917766e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1107016441516973e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263504163359283e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 4
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       5.5911898029240719e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.6838639115494131e-04
+1                                      2.0000037776771173e-04
+2                                     -3.2768175201024208e-04
+3                                     -9.0769452475630841e-05
+4                                     -1.1883221770087006e-04
+5                                      8.7539262555988429e-05
+6                                     -8.2018349761774773e-05
+7                                     -1.2715896382706898e-04
+8                                      7.9313467500371007e-05
+9                                      9.7878200224048306e-06
+10                                    -2.4746389706377381e-05
+11                                    -1.0325973056281995e-04
+12                                    -2.7599890488005929e-05
+13                                    -4.3042084400257696e-06
+14                                     2.4278529682725258e-04
+15                                     2.2213481004580878e-05
+16                                     7.5041403042149651e-05
+17                                     2.1303455542763527e-05
+$End
+$Geometry
+   &GeometryIndex 5
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.232986362089    0.031239083530   -0.532305529721
+              H      1.723079542903    0.028291078230    0.514242894448
+              H     -0.783056558918    1.402860253458    0.101750031307
+              O     -2.505126419253   -4.691174649437    0.165270977390
+              H     -1.581524630515   -3.153216271015   -0.205570119771
+              H     -2.718792863121   -5.501154894072   -1.446647858097
+$End
+$SCF_Energy
+   &GeometryIndex 5
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212395831462374e+02
+$End
+$MP2_Energies
+   &GeometryIndex 5
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212395831462374e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1108370225498323e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263504201687871e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 5
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       6.0558688400010833e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.4106163683441988e-04
+1                                      1.1664760432380378e-04
+2                                     -4.4227906868839900e-04
+3                                     -5.8635472804595412e-05
+4                                     -7.2785708404893030e-05
+5                                      1.4803159727710263e-04
+6                                     -7.4874627755110862e-05
+7                                     -6.7236566105279005e-05
+8                                      1.3561495792034639e-04
+9                                     -5.5604924130245315e-05
+10                                    -1.0597177681196182e-04
+11                                     2.4349155806686895e-05
+12                                     4.0714469307614326e-05
+13                                     1.0686815429944430e-04
+14                                     2.1011652957999942e-04
+15                                     7.3389190339617424e-06
+16                                     2.2478292186278032e-05
+17                                    -7.5833171764773388e-05
+$End
+$Geometry
+   &GeometryIndex 6
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.233507590442    0.032652384347   -0.531004312146
+              H      1.724753665900    0.032114581033    0.514203423821
+              H     -0.780615711703    1.406382926850    0.102046202116
+              O     -2.506737111001   -4.693813090407    0.164771623640
+              H     -1.582872424489   -3.155755153741   -0.206328482903
+              H     -2.720470575965   -5.504737047389   -1.446948058972
+$End
+$SCF_Energy
+   &GeometryIndex 6
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212394907330940e+02
+$End
+$MP2_Energies
+   &GeometryIndex 6
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212394907330940e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1109390286021850e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263504297616961e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 6
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       8.1848418789456315e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.0302517518384624e-04
+1                                      6.9257102870562415e-06
+2                                     -5.8670159725705134e-04
+3                                     -2.3729430847545252e-05
+4                                      1.7460771546025378e-06
+5                                      2.2486673285350423e-04
+6                                     -4.8869378490874055e-05
+7                                      1.2968771296320569e-05
+8                                      2.1087639236070169e-04
+9                                     -1.2074514755735025e-04
+10                                    -1.8587632856768496e-04
+11                                     1.4797035018774413e-04
+12                                     1.1797953331663460e-04
+13                                     2.3457364217265020e-04
+14                                     1.9016496818106444e-04
+15                                    -2.7660751066466496e-05
+16                                    -7.0337873670309886e-05
+17                                    -1.8717684639003862e-04
+$End
+$Geometry
+   &GeometryIndex 7
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.233697559106    0.034009766390   -0.528163498838
+              H      1.727294307525    0.037349599600    0.513852464677
+              H     -0.777286837472    1.411396027492    0.102241176921
+              O     -2.508740845103   -4.696861882283    0.163817669080
+              H     -1.584554113625   -3.159098482939   -0.208094258084
+              H     -2.722844637245   -5.509950427567   -1.446913158200
+$End
+$SCF_Energy
+   &GeometryIndex 7
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212395348858897e+02
+$End
+$MP2_Energies
+   &GeometryIndex 7
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212395348858897e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1109106936067672e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263504455794964e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 7
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       9.7936182378856817e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      6.4225789372141656e-05
+1                                     -8.4897197182527695e-05
+2                                     -6.7822601272701094e-04
+3                                     -8.5580939218829477e-06
+4                                      8.1500080138691231e-05
+5                                      2.7685438328556300e-04
+6                                     -1.2569749121942031e-06
+7                                      7.6583143055822256e-05
+8                                      2.6792229333644224e-04
+9                                     -1.3881869238496769e-04
+10                                    -2.0403566444825855e-04
+11                                     1.8039097054661779e-04
+12                                     1.5364909932617798e-04
+13                                     2.9087457588115873e-04
+14                                     1.9292186165288140e-04
+15                                    -6.9241127715171172e-05
+16                                    -1.6002493818306068e-04
+17                                    -2.3986349640414684e-04
+$End
+$Geometry
+   &GeometryIndex 8
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.232826585134    0.034453758615   -0.522467466268
+              H      1.731078457330    0.044240765493    0.512783048300
+              H     -0.772907919195    1.418315384862    0.102079585796
+              O     -2.511096726707   -4.699894113214    0.162274876991
+              H     -1.586412280156   -3.163143812225   -0.211722668831
+              H     -2.725922683221   -5.517127382838   -1.446206980433
+$End
+$SCF_Energy
+   &GeometryIndex 8
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212397497333279e+02
+$End
+$MP2_Energies
+   &GeometryIndex 8
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212397497333279e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1107232602729213e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263504729936008e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 8
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       9.7003896493421976e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                      1.6885910715525032e-05
+1                                     -1.5469276104521090e-04
+2                                     -6.6835986724578939e-04
+3                                     -9.4998973100210438e-06
+4                                      1.5655061994413258e-04
+5                                      2.8554670094222551e-04
+6                                      6.3688225697827727e-05
+7                                      1.1850934881633274e-04
+8                                      2.8658332741668749e-04
+9                                     -9.4355758232946008e-05
+10                                    -1.3672124909409542e-04
+11                                     1.0138731213442387e-04
+12                                     1.3363715775879456e-04
+13                                     2.4386077463187800e-04
+14                                     2.0301398014424717e-04
+15                                    -1.1035563956450240e-04
+16                                    -2.2750673321749945e-04
+17                                    -2.0817145368094009e-04
+$End
+$Geometry
+   &GeometryIndex 9
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.230256562104    0.032445232330   -0.514959304388
+              H      1.734651497891    0.049440194865    0.510925735492
+              H     -0.769603975325    1.424035954994    0.101241873206
+              O     -2.512512244436   -4.700658220151    0.160814698826
+              H     -1.587206276390   -3.165555015268   -0.216551947687
+              H     -2.728020130660   -5.522863546076   -1.444730659892
+$End
+$SCF_Energy
+   &GeometryIndex 9
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212400538599547e+02
+$End
+$MP2_Energies
+   &GeometryIndex 9
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212400538599547e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1104495468872080e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263505034068419e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 9
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       7.2095174519168836e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -2.0497590891278145e-05
+1                                     -1.5106630810557409e-04
+2                                     -4.8786004860902621e-04
+3                                     -2.3294662921440057e-05
+4                                      1.6785907690921881e-04
+5                                      2.1754052018978232e-04
+6                                      1.0266663706304593e-04
+7                                      1.0496433975979574e-04
+8                                      2.2614803114025077e-04
+9                                     -1.9726063144216710e-06
+10                                    -4.0730421574930453e-06
+11                                    -5.4662808383766637e-05
+12                                     5.9691990649455434e-05
+13                                     8.9097218201897310e-05
+14                                     1.7986268123608602e-04
+15                                    -1.1659376736164635e-04
+16                                    -2.0678128403475021e-04
+17                                    -8.1028375548526654e-05
+$End
+$Geometry
+   &GeometryIndex 10
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.226878529779    0.028411845050   -0.508934625808
+              H      1.736277047538    0.050056292371    0.508976685211
+              H     -0.769245790943    1.425522106277    0.099955099601
+              O     -2.512213847835   -4.698433627183    0.160328596278
+              H     -1.586347662309   -3.164816778325   -0.220386328530
+              H     -2.727782843045   -5.523895237496   -1.443199031196
+$End
+$SCF_Energy
+   &GeometryIndex 10
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212402406745807e+02
+$End
+$MP2_Energies
+   &GeometryIndex 10
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212402406745807e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1102833880809440e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263505240626617e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 10
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       3.7322518243158062e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -2.4771972012279514e-05
+1                                     -6.2866745623897657e-05
+2                                     -1.8854434361064570e-04
+3                                     -4.2084562500814549e-05
+4                                      9.5219297179050585e-05
+5                                      9.0024150438201139e-05
+6                                      8.5469170280731699e-05
+7                                      3.6531777023840473e-05
+8                                      9.9842514637016322e-05
+9                                      6.0414113739446634e-05
+10                                     9.2093073963218919e-05
+11                                    -1.4042328249260633e-04
+12                                    -5.6472523350739601e-06
+13                                    -6.3189851164262290e-05
+14                                     9.3382158254010084e-05
+15                                    -7.3379497419699333e-05
+16                                    -9.7787552258539467e-05
+17                                     4.5718802674711567e-05
+$End
+$Geometry
+   &GeometryIndex 11
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.225258704887    0.025878140217   -0.507631659940
+              H      1.735880799181    0.047795786325    0.508212578961
+              H     -0.770769637765    1.423775828347    0.099221077624
+              O     -2.511271543935   -4.696142099137    0.160795117147
+              H     -1.585193040977   -3.162878133042   -0.221102348831
+              H     -2.726339848208   -5.521584922017   -1.442754369405
+$End
+$SCF_Energy
+   &GeometryIndex 11
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212401987512627e+02
+$End
+$MP2_Energies
+   &GeometryIndex 11
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212401987512627e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1103309498666627e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263505297011292e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 11
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       1.7342295135453945e-04
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -9.0556140473624369e-06
+1                                      7.9343901314837817e-06
+2                                     -2.9541788110896972e-05
+3                                     -3.1590581386277405e-05
+4                                      1.6715637927208933e-05
+5                                      2.1353952396122033e-05
+6                                      3.0311182843450329e-05
+7                                     -3.2975645708338552e-06
+8                                      2.2264963616550407e-05
+9                                      4.3135818230288780e-05
+10                                     8.0329562572929725e-05
+11                                    -7.6533711028253792e-05
+12                                    -3.8552787197977667e-06
+13                                    -8.5762286931308218e-05
+14                                     5.5725734661848242e-06
+15                                    -2.8945526105716123e-05
+16                                    -1.5919739503714864e-05
+17                                     5.6884009641239297e-05
+$End
+$Geometry
+   &GeometryIndex 12
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.225003930059    0.025290666307   -0.507846677002
+              H      1.735551231160    0.046862877512    0.508093605983
+              H     -0.771415671515    1.422871022691    0.099056196838
+              O     -2.511020491475   -4.695580077198    0.161131149327
+              H     -1.584881774612   -3.162220019342   -0.220820932094
+              H     -2.725671790432   -5.520379869276   -1.442872947497
+$End
+$SCF_Energy
+   &GeometryIndex 12
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212401275178317e+02
+$End
+$MP2_Energies
+   &GeometryIndex 12
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212401275178317e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1104023523694952e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263505298702012e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 12
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       9.5417187905549666e-05
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -4.8362975339291681e-06
+1                                      2.3452312360359995e-05
+2                                     -1.8269678948648616e-06
+3                                     -2.5824082747441524e-05
+4                                     -3.0187407351577045e-06
+5                                      9.2444944363619108e-06
+6                                      1.3862997815417000e-05
+7                                     -1.1635837300419394e-05
+8                                      6.6356779026936763e-06
+9                                      9.0085357125797849e-06
+10                                     4.0952312364610222e-05
+11                                     1.0945281935653695e-06
+12                                     2.0105494339419522e-05
+13                                    -5.4090703727596723e-05
+14                                    -3.9353499104034795e-05
+15                                    -1.2316647984718897e-05
+16                                     4.3406555474134745e-06
+17                                     2.4205766197361867e-05
+$End
+$Geometry
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &NCORELESSECP [&Type "Integer"] 0
+   &NGHOSTATOMS [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(6,4), &Units "Bohr"] 
+              O      0.225065600241    0.025256772921   -0.508105219480
+              H      1.735472723612    0.046656972094    0.508090746652
+              H     -0.771608337749    1.422582991186    0.099037347185
+              O     -2.511046997794   -4.695582721088    0.161276019142
+              H     -1.584886644547   -3.162118415480   -0.220522608934
+              H     -2.725430910579   -5.519950998939   -1.443035889010
+$End
+$SCF_Energy
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &SCF_ENERGY [&Type "Double"]      -1.5212400849146258e+02
+$End
+$Mulliken_Population_Analysis
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] 
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &ATOMICCHARGES [&Type "ArrayOfDoubles", &Dim (6,1)] 
+                                                         0
+
+0                                     -7.1159563523018754e-01
+1                                      3.6278722264626584e-01
+2                                      3.6282710082013314e-01
+3                                     -7.2500474904299672e-01
+4                                      3.7600986786165080e-01
+5                                      3.3497619294509806e-01
+$End
+$Loewdin_Population_Analysis
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 6
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] 
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &ATOMICCHARGES [&Type "ArrayOfDoubles", &Dim (6,1)] 
+                                                         0
+
+0                                     -2.9646487688998313e-01
+1                                      1.6725242406129071e-01
+2                                      1.6728165920433724e-01
+3                                     -3.4090985955937114e-01
+4                                      1.5045596049696142e-01
+5                                      1.5238469268672405e-01
+$End
+$Mayer_Population_Analysis
+   &GeometryIndex 13
+   &ListStatus       FIRST
+   &NATOMS [&Type "Integer"] 6 "Total number of atoms"
+   &BONDTHRESH [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &NBONDORDERSPRINT [&Type "Integer"] 4 "The number of bond orders larger than threshold"
+   &BONDORDERS [&Type "ArrayOfDoubles", &Dim (4,1)] "The bond orders"
+                                                         0
+
+0                                      8.7696439923987746e-01
+1                                      8.7692202288153653e-01
+2                                      8.5808562149381729e-01
+3                                      8.9827513430236317e-01
+   &COMPONENTS [&Type "ArrayOfIntegers", &Dim (4,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                           8                           1                           1
+1                                                        0                           8                           2                           1
+2                                                        3                           8                           4                           1
+3                                                        3                           8                           5                           1
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &NA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      8.7115956352301787e+00
+1                                      6.3721277735373416e-01
+2                                      6.3717289917986730e-01
+3                                      8.7250047490429949e+00
+4                                      6.2399013213834964e-01
+5                                      6.6502380705490194e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (6,1)] "Total nuclear charge"
+                                                         0
+
+0                                      8.0000000000000000e+00
+1                                      1.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      8.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                     -7.1159563523017866e-01
+1                                      3.6278722264626584e-01
+2                                      3.6282710082013270e-01
+3                                     -7.2500474904299494e-01
+4                                      3.7600986786165036e-01
+5                                      3.3497619294509806e-01
+   &VA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's total valence"
+                                                         0
+
+0                                      1.7682210731631267e+00
+1                                      8.8289307765474212e-01
+2                                      8.8287443475516492e-01
+3                                      1.7483040729246762e+00
+4                                      8.8520595604644225e-01
+5                                      9.0240931904039501e-01
+   &BVA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      1.7682210731631693e+00
+1                                      8.8289307765474512e-01
+2                                      8.8287443475516680e-01
+3                                      1.7483040729247010e+00
+4                                      8.8520595604644969e-01
+5                                      9.0240931904039523e-01
+   &FA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's free valence"
+                                                         0
+
+0                                      0.0000000000000000e+00
+1                                      0.0000000000000000e+00
+2                                      0.0000000000000000e+00
+3                                      0.0000000000000000e+00
+4                                      0.0000000000000000e+00
+5                                      0.0000000000000000e+00
+$End
+$Mayer_Population_Analysis
+   &GeometryIndex 13
+   &ListStatus       IN
+   &NATOMS [&Type "Integer"] 6 "Total number of atoms"
+   &BONDTHRESH [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &NBONDORDERSPRINT [&Type "Integer"] 4 "The number of bond orders larger than threshold"
+   &BONDORDERS [&Type "ArrayOfDoubles", &Dim (4,1)] "The bond orders"
+                                                         0
+
+0                                      8.3795948865069181e-01
+1                                      8.3792048273748276e-01
+2                                      8.2053199299192425e-01
+3                                      8.5742814738290196e-01
+   &COMPONENTS [&Type "ArrayOfIntegers", &Dim (4,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                           8                           1                           1
+1                                                        0                           8                           2                           1
+2                                                        3                           8                           4                           1
+3                                                        3                           8                           5                           1
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &NA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      8.7066215574390302e+00
+1                                      6.3943817970021710e-01
+2                                      6.3939934498845774e-01
+3                                      8.7202819720599418e+00
+4                                      6.2700773904855545e-01
+5                                      6.6725120676383354e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (6,1)] "Total nuclear charge"
+                                                         0
+
+0                                      8.0000000000000000e+00
+1                                      1.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      8.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                     -7.0662155743903021e-01
+1                                      3.6056182029978290e-01
+2                                      3.6060065501154226e-01
+3                                     -7.2028197205994182e-01
+4                                      3.7299226095144455e-01
+5                                      3.3274879323616646e-01
+   &VA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's total valence"
+                                                         0
+
+0                                      2.0727243077878978e+00
+1                                      8.8848517828425322e-01
+2                                      8.8846875747913967e-01
+3                                      2.0534828288936948e+00
+4                                      8.9145118662786105e-01
+5                                      9.0840423596166742e-01
+   &BVA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      1.6898046152419701e+00
+1                                      8.4342969402222823e-01
+2                                      8.4341421588698939e-01
+3                                      1.6696567231116144e+00
+4                                      8.4700960753606558e-01
+5                                      8.6113870666691594e-01
+   &FA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's free valence"
+                                                         0
+
+0                                      3.8291969254592778e-01
+1                                      4.5055484262025040e-02
+2                                      4.5054541592150242e-02
+3                                      3.8382610578208043e-01
+4                                      4.4441579091795434e-02
+5                                      4.7265529294751439e-02
+$End
+$Mayer_Population_Analysis
+   &GeometryIndex 13
+   &ListStatus       LAST
+   &NATOMS [&Type "Integer"] 6 "Total number of atoms"
+   &BONDTHRESH [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &NBONDORDERSPRINT [&Type "Integer"] 4 "The number of bond orders larger than threshold"
+   &BONDORDERS [&Type "ArrayOfDoubles", &Dim (4,1)] "The bond orders"
+                                                         0
+
+0                                      8.4180731770727102e-01
+1                                      8.4176799636356314e-01
+2                                      8.2484762143705337e-01
+3                                      8.6098462719482194e-01
+   &COMPONENTS [&Type "ArrayOfIntegers", &Dim (4,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                           8                           1                           1
+1                                                        0                           8                           2                           1
+2                                                        3                           8                           4                           1
+3                                                        3                           8                           5                           1
+   &ATNO [&Type "ArrayOfIntegers", &Dim (6,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                        8
+1                                                        1
+2                                                        1
+3                                                        8
+4                                                        1
+5                                                        1
+   &NA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      8.6884882381360775e+00
+1                                      6.4560420905983817e-01
+2                                      6.4556987996944071e-01
+3                                      8.7055413753424737e+00
+4                                      6.4171112828233956e-01
+5                                      6.7308516920984696e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (6,1)] "Total nuclear charge"
+                                                         0
+
+0                                      8.0000000000000000e+00
+1                                      1.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      8.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                     -6.8848823813607751e-01
+1                                      3.5439579094016183e-01
+2                                      3.5443012003055929e-01
+3                                     -7.0554137534247374e-01
+4                                      3.5828887171766044e-01
+5                                      3.2691483079015304e-01
+   &VA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's total valence"
+                                                         0
+
+0                                      2.0923818252221738e+00
+1                                      8.9313219011767975e-01
+2                                      8.9313226071819984e-01
+3                                      2.0595465904683312e+00
+4                                      9.1097929466849747e-01
+5                                      9.1198498134813688e-01
+   &BVA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      1.7146217725452135e+00
+1                                      8.4800320189019252e-01
+2                                      8.4800517289997168e-01
+3                                      1.6801871919409788e+00
+4                                      8.6679965195930808e-01
+5                                      8.6461493814790846e-01
+   &FA [&Type "ArrayOfDoubles", &Dim (6,1)] "Mayer's free valence"
+                                                         0
+
+0                                      3.7776005267696022e-01
+1                                      4.5128988227487246e-02
+2                                      4.5127087818228141e-02
+3                                      3.7935939852735256e-01
+4                                      4.4179642709189379e-02
+5                                      4.7370043200228404e-02
+$End
+$MP2_Energies
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &REFENERGY [&Type "Double"]      -1.5212400849146258e+02  "Reference Energy"
+   &CORRENERGY [&Type "Double"]      -5.1104453557348584e-01  "MP2 correlation energy"
+   &TOTALENERGY [&Type "Double"]      -1.5263505302703607e+02  "MP2 total energy"
+$End
+$MP2_Nuc_Gradient
+   &GeometryIndex 13
+   &ListStatus       OUT
+   &NATOMS [&Type "Integer"] 18
+   &ROOT [&Type "Integer"] 0
+   &GRADNORM [&Type "Double"]       9.5813624198726397e-05
+   &GRAD [&Type "ArrayOfDoubles", &Dim (18,1)] 
+                                                         0
+
+0                                     -5.0844014376563718e-06
+1                                      1.8902248274110800e-05
+2                                     -1.2434114492046455e-05
+3                                     -1.4888610791095880e-05
+4                                     -6.6670284379318281e-06
+5                                      1.5549960885929970e-05
+6                                      3.4187667173925240e-06
+7                                     -4.4703867257758767e-06
+8                                      9.4316143526874952e-06
+9                                     -1.0598602853652966e-05
+10                                     1.6914860180832630e-05
+11                                     4.3351715310904759e-05
+12                                     3.3340761413702680e-05
+13                                    -3.3861209457489161e-05
+14                                    -5.7891172024543067e-05
+15                                    -6.1879125965213014e-06
+16                                     9.1815146613938303e-06
+17                                     1.9919959615699590e-06
+$End
+$SCF_Dipole_Moment
+   &GeometryIndex 13
+   &ListStatus       FIRST
+   &METHOD [&Type "String"] "SCF"
+   &LEVEL [&Type "String"] "Relaxed density"
+   &MULT [&Type "Integer"] 1
+   &STATE [&Type "Integer"] -1
+   &IRREP [&Type "Integer"] 0
+   &NATOMS [&Type "Integer"] 6
+   &DODIPOLEATOM [&Type "Boolean"] false
+   &DIPOLEELECCONTRIB [&Type "ArrayOfDoubles", &Dim (3,1)] "Electronic contribution"
+                                                         0
+
+0                                      2.5685401323548039e-02
+1                                      5.0536553353749930e-02
+2                                      2.1555329667158011e-02
+   &DIPOLENUCCONTRIB [&Type "ArrayOfDoubles", &Dim (3,1)] "Nuclear contribution"
+                                                         0
+
+0                                      5.3979566367249099e-01
+1                                      9.3723403289586482e-01
+2                                     -1.5978883414981371e-01
+   &DIPOLETOTAL [&Type "ArrayOfDoubles", &Dim (3,1)] "Total"
+                                                         0
+
+0                                      5.6548106499603901e-01
+1                                      9.8777058624961478e-01
+2                                     -1.3823350448265570e-01
+   &DIPOLEMAGNITUDE [&Type "Double", &Units "a.u."]       1.1465461472136733e+00
+$End
+$MP2_Dipole_Moment
+   &GeometryIndex 13
+   &ListStatus       IN
+   &METHOD [&Type "String"] "MP2"
+   &LEVEL [&Type "String"] "Unrelaxed density"
+   &MULT [&Type "Integer"] 1
+   &STATE [&Type "Integer"] -1
+   &IRREP [&Type "Integer"] 0
+   &NATOMS [&Type "Integer"] 6
+   &DODIPOLEATOM [&Type "Boolean"] false
+   &DIPOLEELECCONTRIB [&Type "ArrayOfDoubles", &Dim (3,1)] "Electronic contribution"
+                                                         0
+
+0                                      2.1466866276210372e-02
+1                                      4.3209984404180932e-02
+2                                      2.2847368781721271e-02
+   &DIPOLENUCCONTRIB [&Type "ArrayOfDoubles", &Dim (3,1)] "Nuclear contribution"
+                                                         0
+
+0                                      5.3979566367249099e-01
+1                                      9.3723403289586482e-01
+2                                     -1.5978883414981371e-01
+   &DIPOLETOTAL [&Type "ArrayOfDoubles", &Dim (3,1)] "Total"
+                                                         0
+
+0                                      5.6126252994870141e-01
+1                                      9.8044401730004571e-01
+2                                     -1.3694146536809243e-01
+   &DIPOLEMAGNITUDE [&Type "Double", &Units "a.u."]       1.1379978310704417e+00
+$End
+$MP2_Dipole_Moment
+   &GeometryIndex 13
+   &ListStatus       LAST
+   &METHOD [&Type "String"] "MP2"
+   &LEVEL [&Type "String"] "Relaxed density"
+   &MULT [&Type "Integer"] 1
+   &STATE [&Type "Integer"] -1
+   &IRREP [&Type "Integer"] 0
+   &NATOMS [&Type "Integer"] 6
+   &DODIPOLEATOM [&Type "Boolean"] false
+   &DIPOLEELECCONTRIB [&Type "ArrayOfDoubles", &Dim (3,1)] "Electronic contribution"
+                                                         0
+
+0                                      2.0347759800282170e-02
+1                                      4.1071628508771586e-02
+2                                      2.2385465995112073e-02
+   &DIPOLENUCCONTRIB [&Type "ArrayOfDoubles", &Dim (3,1)] "Nuclear contribution"
+                                                         0
+
+0                                      5.3979566367249099e-01
+1                                      9.3723403289586482e-01
+2                                     -1.5978883414981371e-01
+   &DIPOLETOTAL [&Type "ArrayOfDoubles", &Dim (3,1)] "Total"
+                                                         0
+
+0                                      5.6014342347277313e-01
+1                                      9.7830566140463637e-01
+2                                     -1.3740336815470164e-01
+   &DIPOLEMAGNITUDE [&Type "Double", &Units "a.u."]       1.1356594153074318e+00
+$End

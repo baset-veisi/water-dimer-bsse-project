@@ -1,0 +1,26 @@
+# M4.1: Water monomer optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: def2-TZVP
+#
+# Purpose:
+# Obtain the optimized H2O geometry and E_monomer for the M4 interaction-energy calculation.
+#
+# Difference from M3:
+# M3 used B3LYP/G/def2-SVP.
+# M4 uses B3LYP/G/def2-TZVP.
+#
+# This increases the basis-set size within the same def2 family:
+# def2-SVP  ->  def2-TZVP
+#
+# The goal is to test whether a larger triple-zeta polarized basis reduces
+# the strong BSSE observed for B3LYP/G/def2-SVP.
+
+! B3LYP/G def2-TZVP TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

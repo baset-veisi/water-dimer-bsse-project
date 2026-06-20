@@ -1,0 +1,37 @@
+# M3.2: Water dimer geometry optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: def2-SVP
+#
+# Purpose:
+# Obtain the optimized (H2O)2 geometry and E_dimer for the M3 interaction-energy calculation.
+#
+# Difference from M1 and M2:
+# M1 used B3LYP/G/6-31G(d,p).
+# M2 used B3LYP/G/6-31+G(d,p).
+# M3 uses B3LYP/G/def2-SVP, changing to a modern polarized double-zeta def2 basis set.
+#
+# Starting geometry:
+# Converged M2.2 B3LYP/G/6-31+G(d,p) water-dimer geometry.
+# This is only the starting geometry; ORCA will reoptimize it at the M3 level.
+#
+# Notes:
+# - This is a real dimer optimization, not a counterpoise calculation.
+# - M3.3 and M3.4 must use the final converged Cartesian geometry from this calculation.
+# - MaxIter is increased because the M2 dimer required a continuation step.
+
+! B3LYP/G def2-SVP TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+%geom
+  MaxIter 200
+end
+
+* xyz 0 1
+O     0.1095050000  -0.0146890000  -0.2448830000
+H     0.9390710000   0.0489540000   0.2450530000
+H    -0.4227760000   0.7435050000   0.0274660000
+O    -1.3435050000  -2.4941470000   0.0782880000
+H    -0.8241280000  -1.6819050000  -0.0531110000
+H    -1.4387220000  -2.8900130000  -0.7953860000
+*

@@ -1,0 +1,30 @@
+# X2.1: Water monomer optimization with implicit solvent
+# Method: Gaussian-style B3LYP functional
+# Basis: def2-TZVP
+# Solvent model: CPCM(Water)
+#
+# Purpose:
+# Obtain the optimized H2O geometry and E_monomer for the X2 interaction-energy calculation.
+#
+# Difference from M4:
+# M4 used B3LYP/G/def2-TZVP in the gas phase.
+# X2 uses B3LYP/G/def2-TZVP with CPCM(Water).
+#
+# Therefore X2 tests the effect of an implicit water environment
+# while keeping the functional and orbital basis set fixed.
+#
+# Notes:
+# - CPCM(Water) is a continuum solvation model.
+# - It does not add explicit water molecules.
+# - The gas-phase benchmark should not be directly used as an exact target for X2.
+# - DefGrid3 is kept because this is a DFT calculation.
+
+! B3LYP/G def2-TZVP CPCM(Water) TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

@@ -1,0 +1,41 @@
+# M7.2: Water dimer geometry optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: aug-cc-pVTZ
+#
+# Purpose:
+# Obtain the optimized (H2O)2 geometry and E_dimer for the M7 interaction-energy calculation.
+#
+# Difference from M4/M5:
+# M4 used B3LYP/G/def2-TZVP.
+# M5 used B3LYP/G/def2-TZVPD.
+# M7 uses B3LYP/G/aug-cc-pVTZ.
+#
+# This changes the basis-set family from def2 to the augmented Dunning
+# correlation-consistent triple-zeta basis.
+#
+# Starting geometry:
+# Converged M5.2 B3LYP/G/def2-TZVPD water-dimer geometry.
+# This is only the starting geometry; ORCA will reoptimize it at the M7 level.
+#
+# Notes:
+# - This is a real dimer optimization, not a counterpoise calculation.
+# - M7.3 and M7.4 must use the final converged Cartesian geometry from this calculation.
+# - MaxIter is increased to reduce the chance of needing a continuation run.
+# - aug-cc-pVTZ includes diffuse functions and may be slower than the previous def2 jobs.
+
+! B3LYP/G aug-cc-pVTZ TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+%geom
+  MaxIter 200
+end
+
+* xyz 0 1
+O     0.1287630000   0.0267430000  -0.2803350000
+H     0.9176000000   0.0187980000   0.2738950000
+H    -0.4145140000   0.7493730000   0.0545870000
+O    -1.3279910000  -2.4874030000   0.0846640000
+H    -0.8383990000  -1.6718990000  -0.1106610000
+H    -1.4460150000  -2.9239070000  -0.7647240000
+*

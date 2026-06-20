@@ -1,0 +1,43 @@
+# X2.2: Water dimer geometry optimization with implicit solvent
+# Method: Gaussian-style B3LYP functional
+# Basis: def2-TZVP
+# Solvent model: CPCM(Water)
+#
+# Purpose:
+# Obtain the optimized (H2O)2 geometry and E_dimer for the X2 interaction-energy calculation.
+#
+# Difference from M4:
+# M4 used B3LYP/G/def2-TZVP in the gas phase.
+# X2 uses B3LYP/G/def2-TZVP with CPCM(Water).
+#
+# Therefore X2 tests the effect of an implicit water environment
+# while keeping the functional and orbital basis set fixed.
+#
+# Starting geometry:
+# Converged M4.2 B3LYP/G/def2-TZVP gas-phase water-dimer geometry.
+# This is only the starting geometry; ORCA will reoptimize it in CPCM(Water).
+#
+# Notes:
+# - This is a real dimer optimization, not a counterpoise calculation.
+# - X2.3 and X2.4, if performed, must use the final converged Cartesian geometry from this calculation.
+# - CPCM(Water) changes the electrostatic environment and polarization response.
+# - The result should be interpreted as a model-extension result, not as a direct gas-phase benchmark reproduction.
+# - DefGrid3 is kept because this is a DFT calculation.
+# - MaxIter is increased to reduce the chance of needing a continuation run.
+
+! B3LYP/G def2-TZVP CPCM(Water) TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+%geom
+  MaxIter 200
+end
+
+* xyz 0 1
+O     0.1254300000   0.0208800000  -0.2797970000
+H     0.9145160000   0.0117970000   0.2730140000
+H    -0.4186250000   0.7429020000   0.0534400000
+O    -1.3241530000  -2.4805180000   0.0850370000
+H    -0.8348340000  -1.6656930000  -0.1110200000
+H    -1.4428900000  -2.9176630000  -0.7632470000
+*

@@ -1,0 +1,29 @@
+# M6.1: Water monomer optimization
+# Method: RI-MP2
+# Basis: def2-TZVP
+# Auxiliary basis: def2-TZVP/C
+#
+# Purpose:
+# Obtain the optimized H2O geometry and E_monomer for the M6 interaction-energy calculation.
+#
+# Difference from M4:
+# M4 used B3LYP/G/def2-TZVP.
+# M6 uses RI-MP2/def2-TZVP.
+#
+# Therefore M6 tests the effect of changing the electronic-structure method
+# while keeping the orbital basis set fixed.
+#
+# Notes:
+# - RI-MP2 is a correlated wavefunction method, not a DFT functional.
+# - No DFT integration grid is needed, so DefGrid3 is not used here.
+# - def2-TZVP/C is the auxiliary correlation fitting basis for RI-MP2.
+
+! RI-MP2 def2-TZVP def2-TZVP/C TightSCF TightOpt PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

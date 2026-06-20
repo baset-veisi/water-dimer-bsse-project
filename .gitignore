@@ -33,9 +33,15 @@ env/
 *.tar.gz
 *.dmg
 
-# Do not commit local ORCA binaries or license-related files
-orca
-orca_*
+# Do not commit local ORCA binaries or ORCA installation folders
+/orca
+/orca_5_*
+/orca_6_*
+/orca_7_*
+
+# But allow the project ORCA input/output folder
+!orca_inout/
+!orca_inout/**
 
 # IDE
 .idea/

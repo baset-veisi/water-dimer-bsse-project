@@ -1,0 +1,28 @@
+# M2.4: Counterpoise fragment B single-point calculation
+# Method: Gaussian-style B3LYP functional
+# Basis: 6-31+G(d,p)
+#
+# Purpose:
+# Compute E_B^AB, the energy of water monomer B in the full M2 dimer basis.
+#
+# Protocol:
+# - Atoms 1-3 are ghost atoms: water monomer A contributes basis functions only.
+# - Atoms 4-6 are real: water monomer B.
+# - Geometry is fixed at the converged M2.2 dimer geometry.
+# - This is a single-point calculation, not an optimization.
+#
+# Important:
+# Do not use TightOpt here. This is the second CP-SP correction step.
+
+! B3LYP/G 6-31+G(d,p) TightSCF DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* xyz 0 1
+O:   0.1095050000  -0.0146890000  -0.2448830000
+H:   0.9390710000   0.0489540000   0.2450530000
+H:  -0.4227760000   0.7435050000   0.0274660000
+O   -1.3435050000  -2.4941470000   0.0782880000
+H   -0.8241280000  -1.6819050000  -0.0531110000
+H   -1.4387220000  -2.8900130000  -0.7953860000
+*

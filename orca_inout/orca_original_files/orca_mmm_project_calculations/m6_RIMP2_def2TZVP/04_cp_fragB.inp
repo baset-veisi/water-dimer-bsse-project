@@ -1,0 +1,31 @@
+# M6.4: Counterpoise fragment B single-point calculation
+# Method: RI-MP2
+# Basis: def2-TZVP
+# Auxiliary basis: def2-TZVP/C
+#
+# Purpose:
+# Compute E_B^AB, the energy of water monomer B in the full M6 dimer basis.
+#
+# Protocol:
+# - Atoms 1-3 are ghost atoms: water monomer A contributes basis functions only.
+# - Atoms 4-6 are real: water monomer B.
+# - Geometry is fixed at the converged M6.2 RI-MP2/def2-TZVP dimer geometry.
+# - This is a single-point calculation, not an optimization.
+#
+# Important:
+# Do not use TightOpt here.
+# RI-MP2 is not DFT, so no DFT grid keyword such as DefGrid3 is used.
+# def2-TZVP/C is the auxiliary correlation fitting basis for RI-MP2.
+
+! RI-MP2 def2-TZVP def2-TZVP/C TightSCF PrintBasis PAL4
+
+%maxcore 1000
+
+* xyz 0 1
+O:   0.1191000000   0.0133650000  -0.2688780000
+H:   0.9183730000   0.0246900000   0.2688700000
+H:  -0.4083180000   0.7527980000   0.0524080000
+O   -1.3287890000  -2.4847950000   0.0853440000
+H   -0.8386860000  -1.6733210000  -0.1166960000
+H   -1.4422360000  -2.9210320000  -0.7636220000
+*

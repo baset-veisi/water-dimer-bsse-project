@@ -1,0 +1,28 @@
+# M3.1: Water monomer optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: def2-SVP
+#
+# Purpose:
+# Obtain the optimized H2O geometry and E_monomer for the M3 interaction-energy calculation.
+#
+# Difference from M1 and M2:
+# M1 used 6-31G(d,p).
+# M2 used 6-31+G(d,p).
+# M3 uses def2-SVP, a modern valence double-zeta polarized def2 basis set.
+#
+# This allows us to test how changing the basis-set family affects:
+# - monomer energy
+# - dimer geometry
+# - uncorrected interaction energy
+# - CP-SP corrected interaction energy
+# - size of the BSSE correction
+
+! B3LYP/G def2-SVP TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

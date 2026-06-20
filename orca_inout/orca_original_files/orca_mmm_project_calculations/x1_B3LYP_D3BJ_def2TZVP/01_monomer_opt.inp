@@ -1,0 +1,28 @@
+# X1.1: Water monomer optimization
+# Method: Gaussian-style B3LYP functional with D3BJ dispersion correction
+# Basis: def2-TZVP
+#
+# Purpose:
+# Obtain the optimized H2O geometry and E_monomer for the X1 interaction-energy calculation.
+#
+# Difference from M4:
+# M4 used B3LYP/G/def2-TZVP.
+# X1 uses B3LYP/G-D3BJ/def2-TZVP.
+#
+# Therefore X1 tests the effect of adding empirical D3BJ dispersion
+# while keeping the orbital basis set fixed.
+#
+# Notes:
+# - D3BJ is a dispersion correction, not a new orbital basis.
+# - The basis set is kept equal to M4 so that the effect of dispersion can be isolated.
+# - DefGrid3 is kept because this is still a DFT calculation.
+
+! B3LYP/G D3BJ def2-TZVP TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+* int 0 1
+O  0 0 0   0.000000   0.000000   0.000000
+H  1 0 0   0.958000   0.000000   0.000000
+H  1 2 0   0.958000 104.477600   0.000000
+*

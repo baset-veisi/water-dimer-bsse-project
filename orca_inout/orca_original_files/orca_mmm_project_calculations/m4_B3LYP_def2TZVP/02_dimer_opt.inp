@@ -1,0 +1,39 @@
+# M4.2: Water dimer geometry optimization
+# Method: Gaussian-style B3LYP functional
+# Basis: def2-TZVP
+#
+# Purpose:
+# Obtain the optimized (H2O)2 geometry and E_dimer for the M4 interaction-energy calculation.
+#
+# Difference from M3:
+# M3 used B3LYP/G/def2-SVP.
+# M4 uses B3LYP/G/def2-TZVP.
+#
+# This increases the basis-set size within the same def2 family:
+# def2-SVP  ->  def2-TZVP
+#
+# Starting geometry:
+# Converged M3.2 B3LYP/G/def2-SVP water-dimer geometry.
+# This is only the starting geometry; ORCA will reoptimize it at the M4 level.
+#
+# Notes:
+# - This is a real dimer optimization, not a counterpoise calculation.
+# - M4.3 and M4.4 must use the final converged Cartesian geometry from this calculation.
+# - MaxIter is increased to reduce the chance of needing a continuation run.
+
+! B3LYP/G def2-TZVP TightSCF TightOpt DefGrid3 PrintBasis PAL4
+
+%maxcore 1000
+
+%geom
+  MaxIter 200
+end
+
+* xyz 0 1
+O     0.1596630000   0.0546250000  -0.3639570000
+H     0.8366940000  -0.1029800000   0.3099980000
+H    -0.4892020000   0.6119660000   0.0897090000
+O    -1.2776000000  -2.3824580000   0.1126370000
+H    -0.7813660000  -1.5982570000  -0.1843760000
+H    -1.4287450000  -2.8711910000  -0.7065840000
+*
