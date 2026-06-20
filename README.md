@@ -225,7 +225,6 @@ papers/
 large ORCA binary/intermediate files
 ```
 
-The `papers/` directory is excluded because it may contain copyrighted literature PDFs.
 
 ---
 
